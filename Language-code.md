@@ -1,4 +1,3 @@
-#### Language code
 ```
 aa_DJ
 af_ZA
