@@ -65,21 +65,25 @@ The script will scan your VGA Controllers and let you the choice to install prop
 </a>
 
 ### HDD Dedicated
+Enter the HDD to use, example for /dev/sda enter `sda`
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/12_disk.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/12_disk.png">
 </a>
 
 ### Format
+Format the entire drive. WARNING all data will be lost
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/13_format.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/13_format.png">
 </a>
 
 ### Partitions
+Enter the required size of partitions, more informations on partitioning are available [here](https://wiki.archlinux.org/index.php/partitioning)
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/14_partitions.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/14_partitions.png">
 </a>
 
 ### Mount
+You are done! Partitions are mounted and swap activated, you can run the installation
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/15_mount&start.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/15_mount&start.png">
 </a>
