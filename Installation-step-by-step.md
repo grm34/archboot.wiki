@@ -1,14 +1,17 @@
 ### Start archboot
+Just type `y` to start downloading archboot sources
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/01_sources.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/01_sources.png">
 </a>
 
 ### Language
+Enter the language code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/Language-code)
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/02_language.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/02_language.png">
 </a>
 
 ### TimeZone
+Enter the region code (timezone) of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/TimeZone-code)
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/03_timezone.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/03_timezone.png">
 </a>
