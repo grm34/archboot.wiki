@@ -4,7 +4,7 @@
 </a>
 
 ### Language
-![02_language](https://github.com/grm34/archboot/blob/gh-pages/wiki/02_language.png)
+![02_language](https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/02_language.png)
 
 ### TimeZone
 ![03_timezone](https://github.com/grm34/archboot/blob/gh-pages/wiki/03_timezone.png)
