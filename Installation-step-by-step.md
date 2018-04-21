@@ -4,43 +4,71 @@
 </a>
 
 ### Language
-![02_language](https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/02_language.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/02_language.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/02_language.png">
+</a>
 
 ### TimeZone
-![03_timezone](https://github.com/grm34/archboot/blob/gh-pages/wiki/03_timezone.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/03_timezone.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/03_timezone.png">
+</a>
 
 ### Hostname
-![04_hostname](https://github.com/grm34/archboot/blob/gh-pages/wiki/04_hostname.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/04_hostname.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/04_hostname.png">
+</a>
 
 ### Root
-![05_root](https://github.com/grm34/archboot/blob/gh-pages/wiki/05_root.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/05_root.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/05_root.png">
+</a>
 
 ### User
-![06_user](https://github.com/grm34/archboot/blob/gh-pages/wiki/06_user.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/06_user.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/06_user.png">
+</a>
 
 ### Multilib Support
-![07_multilib](https://github.com/grm34/archboot/blob/gh-pages/wiki/07_multilib.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/07_multilib.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/07_multilib.png">
+</a>
 
 ### AUR Support
-![08_yaourt](https://github.com/grm34/archboot/blob/gh-pages/wiki/08_yaourt.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/08_yaourt.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/08_yaourt.png">
+</a>
 
 ### Desktop Environment
-![09_desktop](https://github.com/grm34/archboot/blob/gh-pages/wiki/09_desktop.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/09_desktop.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/09_desktop.png">
+</a>
 
 ### Display Manager
-![10_display](https://github.com/grm34/archboot/blob/gh-pages/wiki/10_display.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/10_display.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/10_display.png">
+</a>
 
 ### VGA Controller
-![11_vga](https://github.com/grm34/archboot/blob/gh-pages/wiki/11_vga.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/11_vga.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/11_vga.png">
+</a>
 
 ### HDD Dedicated
-![12_disk](https://github.com/grm34/archboot/blob/gh-pages/wiki/12_disk.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/12_disk.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/12_disk.png">
+</a>
 
 ### Format
-![13_format](https://github.com/grm34/archboot/blob/gh-pages/wiki/13_format.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/13_format.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/13_format.png">
+</a>
 
 ### Partitions
-![14_partitions](https://github.com/grm34/archboot/blob/gh-pages/wiki/14_partitions.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/14_partitions.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/14_partitions.png">
+</a>
 
 ### Mount
-![15_mount&start](https://github.com/grm34/archboot/blob/gh-pages/wiki/15_mount&start.png)
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/15_mount&start.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/15_mount&start.png">
+</a>
