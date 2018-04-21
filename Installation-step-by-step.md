@@ -23,12 +23,13 @@ Enter the hostname (your computeur name) of your choice
 </a>
 
 ### Root
-Enter a secure password for administrator (root), it's normal that nothing shows up typing password, for security reasons there is no feedback of passwords given in linux terminal
+Enter a secure password for the administrator (**root**), it's normal that nothing shows up typing password, for security reasons there is no feedback of passwords given in linux terminal
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/05_root.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/05_root.png">
 </a>
 
 ### User
+Enter username of your choice and if you want to give full power to him (adding ALL to sudoers and granted to all groups)
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/06_user.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/06_user.png">
 </a>
