@@ -53,7 +53,7 @@ If you want to install a desktop environment, you can select the one you like
 </a>
 
 ### Display Manager
-You can use the display manager of your choice, no will use the default one of the desktop environment you choose
+You can use the display manager of your choice or the default one of the desktop environment you choose will be used
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/10_display.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/10_display.png">
 </a>
