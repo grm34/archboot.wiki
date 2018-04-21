@@ -35,26 +35,31 @@ Enter username of your choice and if you want to give full power to him (adding 
 </a>
 
 ### Multilib Support
+If your plan is to use 32-bit applications, you can enable [multilib](https://wiki.archlinux.org/index.php/multilib) support
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/07_multilib.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/07_multilib.png">
 </a>
 
 ### AUR Support
+If your plan is to use applications from AUR, you can enable [Arch User Repository](https://wiki.archlinux.org/index.php/Arch_User_Repository) support
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/08_yaourt.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/08_yaourt.png">
 </a>
 
 ### Desktop Environment
+If you want to install a desktop environment, you can select the one you like
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/09_desktop.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/09_desktop.png">
 </a>
 
 ### Display Manager
+You can use the display manager of your choice, no will use the default one of the desktop environment you choose
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/10_display.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/10_display.png">
 </a>
 
 ### VGA Controller
+The script will scan your VGA Controllers and let you the choice to install proprietary drivers instead of open source ones. In case of dual controller (Nvidia+Intel) [Bumblebee](https://wiki.archlinux.org/index.php/bumblebee) support is also available
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/11_vga.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/11_vga.png">
 </a>
