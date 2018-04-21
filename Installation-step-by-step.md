@@ -1,4 +1,4 @@
-### Start
+### Start archboot
 ![01_sources](https://github.com/grm34/archboot/blob/gh-pages/wiki/01_sources.png)
 
 ### Language
@@ -17,7 +17,7 @@
 ![06_user](https://github.com/grm34/archboot/blob/gh-pages/wiki/06_user.png)
 
 ### Multilib Support
-![07_multilib](https://github.com/grm34/archboot/blob/gh-pages/wiki/07_multilibs.png)
+![07_multilib](https://github.com/grm34/archboot/blob/gh-pages/wiki/07_multilib.png)
 
 ### AUR Support
 ![08_yaourt](https://github.com/grm34/archboot/blob/gh-pages/wiki/08_yaourt.png)
