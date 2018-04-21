@@ -1,5 +1,5 @@
 ### Start archboot
-Just type `y` to start downloading archboot sources
+Just enter `y` to start downloading archboot sources
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/01_sources.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/01_sources.png">
 </a>
@@ -17,11 +17,13 @@ Enter the region code (timezone) of your choice, full list is available [here](h
 </a>
 
 ### Hostname
+Enter the hostname (your computeur name) of your choice
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/04_hostname.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/04_hostname.png">
 </a>
 
 ### Root
+Enter a secure password for administrator (root), it's normal that nothing shows up typing password, for security reasons there is no feedback of passwords given in linux terminal
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/05_root.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/05_root.png">
 </a>
