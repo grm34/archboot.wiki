@@ -1,6 +1,6 @@
 ### Start archboot
-<a href="https://github.com/grm34/archboot/blob/gh-pages/wiki/01_sources.png">
-  <img src="https://github.com/grm34/archboot/blob/gh-pages/wiki/01_sources.png">
+<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/01_sources.png">
+  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/01_sources.png">
 </a>
 
 ### Language
