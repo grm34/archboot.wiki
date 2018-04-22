@@ -1,3 +1,5 @@
+If your plan is to install a desktop environment, available ones are:
+
 * [Gnome](https://wiki.archlinux.org/index.php/GNOME)
 * [KDE](https://wiki.archlinux.org/index.php/KDE)
 * [Deepin](https://wiki.archlinux.org/index.php/Deepin_Desktop_Environment)
