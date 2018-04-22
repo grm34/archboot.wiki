@@ -9,6 +9,8 @@
 # Welcome to the archboot wiki!
 
 * [Installation step by step](https://github.com/grm34/archboot/wiki/Installation-step-by-step)
-* [List of installed Packages](https://github.com/grm34/archboot/wiki/Installed-Packages)
-* [List of available Language code](https://github.com/grm34/archboot/wiki/Home/_edit)
-* [List of available TimeZone code](https://github.com/grm34/archboot/wiki/TimeZone-code)
+* [Desktop Environment](https://github.com/grm34/archboot/wiki/Desktop-Environment)
+* [Display Manager](https://github.com/grm34/archboot/wiki/Display-Manager)
+* [Language code](https://github.com/grm34/archboot/wiki/Language-code)
+* [TimeZone code](https://github.com/grm34/archboot/wiki/TimeZone-code)
+* [List of installed Packages](https://github.com/grm34/archboot/wiki/List-of-installed-Packages)
