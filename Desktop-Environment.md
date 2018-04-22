@@ -1,4 +1,4 @@
-If your plan is to install a desktop environment, available ones are:
+If your plan is to install a desktop environment, archboot already support:
 
 * [Gnome](https://wiki.archlinux.org/index.php/GNOME)
 * [KDE](https://wiki.archlinux.org/index.php/KDE)
