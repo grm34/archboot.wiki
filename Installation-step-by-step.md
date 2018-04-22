@@ -11,13 +11,13 @@ Enter the language code of your choice, full list is available [here](https://gi
 </a>
 
 ### TimeZone
-Enter the region code (timezone) of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/TimeZone-code), example to set time zone in UTC+1 type `Europe/Paris`:
+Enter the region code (timezone) of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/TimeZone-code), for example to set timezone in UTC+1 type `Europe/Paris`:
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/03_timezone.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/03_timezone.png">
 </a>
 
 ### Hostname
-Enter hostname (computer name) of your choice, example type `my_computer`:
+Enter hostname (computer name) of your choice, for example type `my_computer`:
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/04_hostname.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/04_hostname.png">
 </a>
