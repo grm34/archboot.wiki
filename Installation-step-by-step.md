@@ -53,13 +53,13 @@ If you want to install a desktop environment, you can select here the one you li
 </a>
 
 ### Display Manager
-You can use the display manager of your choice instead of the default one of the chosen desktop environment:
+In case of desktop environment, you can use the display manager of your choice instead of the default desktop one:
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/10_display.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/10_display.png">
 </a>
 
 ### VGA Controller
-Archboot will scan your VGA Controllers and purpose to install proprietary drivers instead of open source. In case of dual controller (Nvidia+Intel) [Bumblebee](https://wiki.archlinux.org/index.php/bumblebee) support is available:
+In case of desktop environment, archboot will scan your VGA Controllers and purpose you to install proprietary drivers instead of open source. In case of dual controller (Nvidia+Intel) [Bumblebee](https://wiki.archlinux.org/index.php/bumblebee) support is available:
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/11_vga.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/11_vga.png">
 </a>
@@ -77,7 +77,7 @@ Format the HDD. WARNING ths will format the entire drive, all data will be lost:
 </a>
 
 ### Partitions
-Enter the required size of partitions, more informations on partitioning are available [here](https://wiki.archlinux.org/index.php/partitioning):
+Enter the desired size of required partitions, more informations on partitioning are available [here](https://wiki.archlinux.org/index.php/partitioning):
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/14_partitions.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/14_partitions.png">
 </a>
