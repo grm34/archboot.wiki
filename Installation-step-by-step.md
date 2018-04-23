@@ -71,7 +71,7 @@ Enter the HDD where you want to install Arch Linux, example for /dev/sda enter `
 </a>
 
 ### Format
-Format the HDD. WARNING ths will format the entire drive, all data will be lost:
+Format the HDD. WARNING this will format the entire drive, all data will be lost:
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/13_format.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/13_format.png">
 </a>
