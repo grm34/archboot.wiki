@@ -34,18 +34,6 @@ Enter username of your choice and choose if you want to give full power to him (
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/06_user.png">
 </a>
 
-### Multilib Support
-If your plan is to use 32-bit applications, you can enable [multilib](https://wiki.archlinux.org/index.php/multilib) support:
-<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/07_multilib.png">
-  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/07_multilib.png">
-</a>
-
-### AUR Support
-If your plan is to use applications from AUR, you can enable [Arch User Repository](https://wiki.archlinux.org/index.php/Arch_User_Repository) support:
-<a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/08_yaourt.png">
-  <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/08_yaourt.png">
-</a>
-
 ### Desktop Environment
 If you want to install a desktop environment, you can select here the one you like:
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/09_desktop.png">
