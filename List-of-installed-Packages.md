@@ -7,8 +7,6 @@
 # Network = ntp networkmanager wget nmap rp-pppoe dhclient iw wpa_supplicant wireless_tools git
 
 # Bootloader = grub os-prober gptfdisk efibootmgr
-
-# Arch User Repository (in case of AUR support) = yaourt customizepkg
 ```
 
 #### Desktop Environment (desktop apps)
