@@ -1,6 +1,6 @@
 #### Arch Linux (system apps)
 ```
-# Arch Linux = base
+# Arch Linux = base base-devel
 
 # Microcode (in case of Intel CPU) = intel-ucode
 
