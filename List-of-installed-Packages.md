@@ -1,6 +1,6 @@
 #### Arch Linux (system apps)
 ```
-# Arch Linux = base base-devel
+# Arch Linux = base
 
 # Microcode (in case of Intel CPU) = intel-ucode
 
@@ -96,7 +96,7 @@ ____ Nvidia Open Source ____
 
 ____ Nvidia Proprietary ____
 
-# Driver = xf86-video-nvidia
+# Driver = nvidia
 
 # OpenGL x64 = nvidia-utils
 
