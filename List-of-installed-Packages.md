@@ -65,9 +65,7 @@ ____ INTEL Open Source ____
 
 # Driver = xf86-video-intel
 
-# OpenGL x64 = mesa
-
-# OpenGL x86 (in case of Multilib support) = lib32-mesa
+# OpenGL = mesa
 
 # Hardware Acceleration = vulkan-intel libva-intel-driver libvdpau-va-gl
 
@@ -76,9 +74,7 @@ ____ ATi/AMD Open Source ____
 
 # Driver = xf86-video-ati xf86-video-amdgpu
 
-# OpenGL x64 = mesa
-
-# OpenGL x86 (in case of Multilib support) = lib32-mesa
+# OpenGL = mesa
 
 # Hardware Acceleration = vulkan-radeon libva-mesa-driver mesa-vdpau
 
@@ -87,9 +83,7 @@ ____ Nvidia Open Source ____
 
 # Driver = xf86-video-nouveau
 
-# OpenGL x64 = mesa
-
-# OpenGL x86 (in case of Multilib support) = lib32-mesa
+# OpenGL = mesa
 
 # Hardware Acceleration = libva-vdpau-driver mesa-vdpau
 
@@ -98,9 +92,7 @@ ____ Nvidia Proprietary ____
 
 # Driver = nvidia
 
-# OpenGL x64 = nvidia-utils
-
-# OpenGL x86 (in case of Multilib support) = lib32-nvidia-utils
+# OpenGL = nvidia-utils
 
 # Hardware Acceleration = libva-vdpau-driver
 
