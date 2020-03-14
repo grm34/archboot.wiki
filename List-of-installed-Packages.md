@@ -1,6 +1,8 @@
 #### Arch Linux (system apps)
 ```
-# Arch Linux = base base-devel linux linux-firmware
+# Arch Linux = base base-devel linux-firmware
+
+# Kernel = linux / linux-hardened / linux-lts / linux-zen
 
 # Microcode (in case of Intel CPU) = intel-ucode
 
@@ -36,7 +38,7 @@ ____ Required Packages ____
 
 # Xorg = xorg-server
 
-# Fonts = xorg-fonts-type1 ttf-dejavu artwiz-fonts font-bh-ttf font-bitstream-speedo gsfonts sdl_ttf ttf-bitstream-vera ttf-cheapskate ttf-liberation ttf-freefont ttf-arphic-uming ttf-baekmuk
+# Fonts = xorg-fonts-type1 ttf-dejavu font-bh-ttf font-bitstream-speedo gsfonts sdl_ttf ttf-bitstream-vera ttf-liberation ttf-freefont ttf-arphic-uming ttf-baekmuk
 
 # NumLock = numlockx
 
