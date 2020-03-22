@@ -11,7 +11,7 @@ Enter the language code of your choice, full list is available [here](https://gi
 </a>
 
 ### TimeZone
-Since **v2.8.4** timezone is auto detected, it only will be prompt if return error.
+Since **v2.8.4** timezone is auto detected, it only will be prompt if error returned.
 
 Enter the region code (timezone) of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/TimeZone-code), for example to set timezone in UTC+1 type `Europe/Paris`:
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/03_timezone.png">
