@@ -55,7 +55,7 @@ In case of desktop environment, archboot will scan your VGA Controllers and purp
 </a>
 
 ### HDD Dedicated
-**WARNING!** Since v2.8.1 **"Are you installing Arch Linux on a dedicated disk?"** will be prompt.
+**WARNING!** Since **v2.8.1** **"Are you installing Arch Linux on a dedicated disk?"** will be prompt.
 **Enter NO only if partitions properly created and formated**.
 Take a look at https://github.com/grm34/archboot/issues/20 for more informations on custom partitioning.
 This option will skip format and partitions process.
