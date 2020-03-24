@@ -11,7 +11,7 @@ Enter the language code of your choice, full list is available [here](https://gi
 </a>
 
 ### TimeZone
-Since **v2.8.4** timezone is auto detected according to user's IP, it only will be prompt if error returned.
+Since **v2.8.4** timezone is auto detected according to user's IP, it only will be prompted if error returned.
 
 Enter the region code (timezone) of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/TimeZone-code), for example to set timezone in UTC+1 type `Europe/Paris`:
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/03_timezone.png">
@@ -31,7 +31,7 @@ Enter a secure password for the administrator (**root**), it's normal that nothi
 </a>
 
 ### User
-Enter username of your choice and choose if you want to give full power to him (granted ALL to sudoers and to all groups):
+Enter username of your choice and choose if you want to give him full power(granted ALL to sudoers and to all groups):
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/06_user.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/06_user.png">
 </a>
@@ -55,9 +55,9 @@ In case of desktop environment, archboot will scan your VGA Controllers and purp
 </a>
 
 ### HDD Dedicated
-**WARNING!** Since **v2.8.1** "Are you installing Arch Linux on a dedicated disk?" will be prompt.
+**WARNING!** Since **v2.8.1** "Do you wish to install Arch Linux on a dedicated disk?" will be prompt.
 **Enter NO only if partitions properly created and formated**.
-Take a look at https://github.com/grm34/archboot/issues/20 for more informations on custom partitioning.
+Take a look at [Custom partitioning](https://github.com/grm34/archboot/wiki/Custom-Partitioning) for more information.
 **This option will skip format and partitions process**.
 
 Enter the HDD where you want to install Arch Linux, example for /dev/sda enter `sda`:
@@ -72,7 +72,7 @@ Format the HDD. **WARNING this will format the entire drive, all data will be lo
 </a>
 
 ### Partitions
-Enter the desired size of required partitions, more informations on partitioning are available [here](https://wiki.archlinux.org/index.php/partitioning):
+Enter the desired size of required partitions, more information on partitioning is available [here](https://wiki.archlinux.org/index.php/partitioning):
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/14_partitions.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/14_partitions.png">
 </a>
