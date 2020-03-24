@@ -11,7 +11,7 @@ Enter the language code of your choice, full list is available [here](https://gi
 </a>
 
 ### TimeZone
-Since **v2.8.4** timezone is auto detected according to user's IP, it only will be prompt if error returned.
+Since **v2.8.4** timezone is auto detected according to user's IP, only will be prompted if error returned.
 
 Enter the region code (timezone) of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/TimeZone-code), for example to set timezone in UTC+1 type `Europe/Paris`:
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/03_timezone.png">
@@ -49,13 +49,13 @@ In case of desktop environment, you can use the display manager of your choice i
 </a>
 
 ### VGA Controller
-In case of desktop environment, archboot will scan your VGA Controllers and purpose you to install proprietary drivers instead of open source. In case of dual controller (Nvidia+Intel) [Bumblebee](https://wiki.archlinux.org/index.php/bumblebee) support is available:
+In case of desktop environment, archboot will scan your VGA Controllers and purposed you to install proprietary drivers instead of open source. In case of dual controller (Nvidia+Intel) [Bumblebee](https://wiki.archlinux.org/index.php/bumblebee) support is available:
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/11_vga.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/11_vga.png">
 </a>
 
 ### HDD Dedicated
-**WARNING!** Since **v2.8.1** "Do you wish to install Arch Linux on a dedicated disk?" will be prompt.
+**WARNING!** Since **v2.8.1** "Do you wish to install Arch Linux on a dedicated disk?" will be prompted.
 **Enter NO only if partitions properly created and formated**.
 Take a look at [Custom partitioning](https://github.com/grm34/archboot/wiki/Custom-Partitioning) for more information.
 **This option will skip format and partitions process**.
