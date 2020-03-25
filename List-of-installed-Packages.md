@@ -1,106 +1,97 @@
-#### Arch Linux (system apps)
-```
-# Arch Linux = base base-devel linux-firmware
+#### Arch Linux (system_apps)
 
-# Kernel = linux / linux-hardened / linux-lts / linux-zen
+* Arch Linux: ```base base-devel linux-firmware```
 
-# Microcode (in case of Intel CPU) = intel-ucode
+* Kernel: ```linux | linux-hardened | linux-lts | linux-zen```
 
-# Network = ntp networkmanager wget nmap rp-pppoe dhclient iw wpa_supplicant wireless_tools git
+* Microcode (in case of Intel CPU): ```intel-ucode```
 
-# Bootloader = grub os-prober gptfdisk efibootmgr
-```
+* Network: ```ntp networkmanager wget nmap rp-pppoe dhclient iw wpa_supplicant wireless_tools git```
 
-#### Desktop Environment (desktop apps)
-```
-# Gnome = gnome gnome-extra
+* Bootloader: ```grub os-prober gptfdisk efibootmgr```
 
-# Kde = plasma kde-applications
+#### Desktop Environment (desktop_apps)
 
-# Lxde = lxde
+* Gnome: ```gnome gnome-extra```
 
-# Xfce = xfce4 xfce4-goodies
+* Kde: ```plasma kde-applications```
 
-# Deepin = deepin deepin-extra
+* Lxde: ```lxde```
 
-# Cinnamon = cinnamon
+* Xfce: ```xfce4 xfce4-goodies```
 
-# Budgie = budgie-desktop
+* Deepin: ```deepin deepin-extra```
 
-# Enlightenment = enlightenment
+* Cinnamon: ```cinnamon```
 
-# Mate = mate mate-extra
+* Budgie: ```budgie-desktop```
 
-# Lxqt = lxqt
+* Enlightenment: ```enlightenment```
 
+* Mate: ```mate mate-extra```
 
-____ Required Packages ____
+* Lxqt: ```lxqt```
 
-# Xorg = xorg-server
+____ Required Packages by Desktop Environment ____
 
-# Fonts = xorg-fonts-type1 ttf-dejavu font-bh-ttf font-bitstream-speedo gsfonts sdl_ttf ttf-bitstream-vera ttf-liberation ttf-freefont ttf-arphic-uming ttf-baekmuk
+* Xorg: ```xorg-server```
 
-# NumLock = numlockx
+* Fonts: ```xorg-fonts-type1 ttf-dejavu font-bh-ttf font-bitstream-speedo gsfonts sdl_ttf ttf-bitstream-vera ttf-liberation ttf-freefont ttf-arphic-uming ttf-baekmuk```
 
-# Terminal = terminator
-````
+* NumLock: ```numlockx```
 
-#### Display Manager (display apps)
-````
-# Gdm = gdm
+* Terminal: ```terminator```
 
-# LightDM = lightdm
+#### Display Manager (display_apps)
 
-# Sddm = sddm
+* Gdm = ```gdm```
 
-# Lxdm = lxdm
+* LightDM = ```lightdm```
 
-# Xdm = xdm
-````
+* Sddm = ```sddm```
 
-#### VGA Drivers (vga apps)
-```
-# Default Driver = xf86-video-vesa
+* Lxdm = ```lxdm```
 
+* Xdm = ```xdm```
 
-____ INTEL Open Source ____
+#### VGA Drivers (vga_apps)
 
-# Driver = xf86-video-intel
+* Default Driver: ```xf86-video-vesa```
 
-# OpenGL = mesa
+____ **INTEL Open Source** ____
 
-# Hardware Acceleration = vulkan-intel libva-intel-driver libvdpau-va-gl
+* Driver: ```xf86-video-intel```
 
+* OpenGL: ```mesa```
 
-____ ATi/AMD Open Source ____
+* Hardware Acceleration: ```vulkan-intel libva-intel-driver libvdpau-va-gl```
 
-# Driver = xf86-video-ati xf86-video-amdgpu
+____ **ATi/AMD Open Source** ____
 
-# OpenGL = mesa
+* Driver: ```xf86-video-ati xf86-video-amdgpu```
 
-# Hardware Acceleration = vulkan-radeon libva-mesa-driver mesa-vdpau
+* OpenGL: ```mesa```
 
+* Hardware Acceleration: ```vulkan-radeon libva-mesa-driver mesa-vdpau```
 
-____ Nvidia Open Source ____
+____ **Nvidia Open Source** ____
 
-# Driver = xf86-video-nouveau
+* Driver: ```xf86-video-nouveau```
 
-# OpenGL = mesa
+* OpenGL: ```mesa```
 
-# Hardware Acceleration = libva-vdpau-driver mesa-vdpau
+* Hardware Acceleration: ```libva-vdpau-driver mesa-vdpau```
 
+____ **Nvidia Proprietary** ____
 
-____ Nvidia Proprietary ____
+* Driver: ```nvidia```
 
-# Driver = nvidia
+* OpenGL: ```nvidia-utils```
 
-# OpenGL = nvidia-utils
+* Hardware Acceleration: ```libva-vdpau-driver```
 
-# Hardware Acceleration = libva-vdpau-driver
+____ **Bumblebee** ____
 
+* Bumblebee with Open Source: ```bumblebee xf86-video-intel xf86-video-nouveau```
 
-____ Bumblebee ____
-
-# Bumblebee with Open Source = bumblebee xf86-video-intel xf86-video-nouveau
-
-# Bumblebee with Proprietary = bumblebee xf86-video-intel xf86-video-nvidia
+* Bumblebee with Proprietary: ```bumblebee xf86-video-intel xf86-video-nvidia```
