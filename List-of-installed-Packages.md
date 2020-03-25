@@ -32,7 +32,7 @@
 
 * Lxqt: ```lxqt```
 
-____ Required Packages by Desktop Environment ____
+____ **Required Packages by Desktop Environment** ____
 
 * Xorg: ```xorg-server```
 
