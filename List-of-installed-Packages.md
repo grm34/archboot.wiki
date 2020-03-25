@@ -1,3 +1,5 @@
+All installed packages are listed here, no more no less.
+
 #### Arch Linux (system_apps)
 
 * Arch Linux: ```base base-devel linux-firmware```
