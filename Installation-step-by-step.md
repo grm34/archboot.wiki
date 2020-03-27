@@ -42,7 +42,7 @@ Enter the HDD where you want to install Arch Linux, example for /dev/sda enter `
 **Warning:** since **v2.8.1** "Do you wish to install Arch Linux on a dedicated disk?" will be prompted.
 Enter NO only if **partitions properly created and formated**.
 More information is available [here](https://github.com/grm34/archboot/wiki/Custom-Partitioning).
-**This option will skip format and partitions process**.
+This option will skip format and partitions process.
 
 ## Format disk
 Format the disk. **Warning:** this will format the entire drive, **all data will be lost**:
