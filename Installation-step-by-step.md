@@ -7,10 +7,9 @@ Enter the language code of your choice, full list is available [here](https://gi
 [![02_language.png](https://www.archboot.org/wiki/02_language.png)](https://www.archboot.org/wiki/02_language.png)
 
 ### TimeZone
-Since **v2.8.4** timezone is auto detected according to user's IP, only will be prompted if error returned.
-
 Enter the region code (timezone) of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/TimeZone-code), for example to set timezone in UTC+1 type `Europe/Paris`:
 [![03_timezone.png](https://www.archboot.org/wiki/03_timezone.png)](https://www.archboot.org/wiki/03_timezone.png)
+**Note:** since **v2.8.4** timezone is auto detected according to user's IP.
 
 ### Hostname
 Enter hostname (computer name) of your choice, for example type `my_computer`:
