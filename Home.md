@@ -1,6 +1,6 @@
 # [![archboot](https://www.archboot.org/assets/images/logo.png)](https://www.archboot.org)
 
-[![version](https://img.shields.io/badge/version-v2.8.5-blue.svg)](https://github.com/grm34/archboot/releases)[![Build Status](https://travis-ci.org/grm34/archboot.svg?branch=master)](https://travis-ci.org/grm34/archboot)[![author](https://img.shields.io/badge/author-grm34-red.svg)](https://github.com/grm34)[![license](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/grm34/archboot/blob/master/LICENSE)[![telegram](https://img.shields.io/badge/Telegram-chat-red)](https://t.me/archboot)[![maintenance](https://img.shields.io/maintenance/yes/2020.svg)](https://github.com/grm34/archboot/pulse)
+# Welcome in the archboot wiki!
 
 * [Installation step by step](https://github.com/grm34/archboot/wiki/Installation-step-by-step)
 * [Desktop Environment](https://github.com/grm34/archboot/wiki/Desktop-Environment)
