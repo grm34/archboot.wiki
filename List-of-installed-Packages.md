@@ -56,7 +56,7 @@ ____ **Required Packages by Desktop Environment** ____
 
 * Xdm = ```xdm```
 
-#### VGA Drivers (vga_apps)
+#### VGA Drivers (vga_apps) (only installed if modsetting off)
 
 * Default Driver: ```xf86-video-vesa```
 
@@ -91,9 +91,3 @@ ____ **Nvidia Proprietary** ____
 * OpenGL: ```nvidia-utils```
 
 * Hardware Acceleration: ```libva-vdpau-driver```
-
-____ **Bumblebee** ____
-
-* Bumblebee with Open Source: ```bumblebee xf86-video-intel xf86-video-nouveau```
-
-* Bumblebee with Proprietary: ```bumblebee xf86-video-intel xf86-video-nvidia```
