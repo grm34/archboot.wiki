@@ -1,5 +1,7 @@
 ### Start archboot
 Welcome in archboot! Please enter `y` to start downloading sources:
+[![01_sources.png](https://www.archboot.org/wiki/01_sources.png)](https://www.archboot.org/wiki/01_sources.png)
+
 <a href="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/01_sources.png">
   <img src="https://raw.githubusercontent.com/grm34/archboot/gh-pages/wiki/01_sources.png">
 </a>
