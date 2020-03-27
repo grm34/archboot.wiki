@@ -1,5 +1,5 @@
 ### Start archboot
-Welcome in archboot! Please enter `y` to start downloading sources:
+Welcome in archboot! Please enter yes *`y`* to start downloading sources:
 [![01_sources.png](https://www.archboot.org/wiki/01_sources.png)](https://www.archboot.org/wiki/01_sources.png)
 
 ### Language
