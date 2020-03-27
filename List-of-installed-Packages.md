@@ -36,7 +36,7 @@ All installed packages are listed here, no more no less.
 
 * Lxqt: *`lxqt`*
 
-____ **Required Packages by Desktop Environment** ____
+*____ **Required Packages by Desktop Environment** ____*
 
 * Xorg: *`xorg-server`*
 
@@ -74,7 +74,7 @@ ____ **Required Packages by Desktop Environment** ____
 
 * Hardware Acceleration: *`vulkan-intel libva-intel-driver libvdpau-va-gl`*
 
-____ **ATi/AMD Open Source** ____
+*____ **ATi/AMD Open Source** ____*
 
 * Driver: *`xf86-video-ati xf86-video-amdgpu`*
 
@@ -82,7 +82,7 @@ ____ **ATi/AMD Open Source** ____
 
 * Hardware Acceleration: *`vulkan-radeon libva-mesa-driver mesa-vdpau`*
 
-____ **Nvidia Open Source** ____
+*____ **Nvidia Open Source** ____*
 
 * Driver: *`xf86-video-nouveau`*
 
@@ -90,7 +90,7 @@ ____ **Nvidia Open Source** ____
 
 * Hardware Acceleration: *`libva-vdpau-driver mesa-vdpau`*
 
-____ **Nvidia Proprietary** ____
+*____ **Nvidia Proprietary** ____*
 
 * Driver: *`nvidia`*
 
