@@ -13,6 +13,7 @@ All installed packages are listed here, no more no less.
 * Bootloader: *`grub os-prober gptfdisk efibootmgr`*
 
 #### Desktop Environment (desktop_apps)
+
 *Packages only installed if desired by user.*
 
 * Gnome: *`gnome gnome-extra`*
@@ -36,6 +37,7 @@ All installed packages are listed here, no more no less.
 * Lxqt: *`lxqt`*
 
 ____ **Required Packages by Desktop Environment** ____
+
 *Packages only installed if desired by user.*
 
 * Xorg: *`xorg-server`*
@@ -47,6 +49,7 @@ ____ **Required Packages by Desktop Environment** ____
 * Terminal: *`terminator`*
 
 #### Display Manager (display_apps)
+
 *Packages only installed if desired by user.*
 
 * Gdm = *`gdm`*
@@ -60,6 +63,7 @@ ____ **Required Packages by Desktop Environment** ____
 * Xdm = *`xdm`*
 
 #### VGA Drivers (vga_apps)
+
 *Packages only installed if desired by user.*
 
 * Default Driver: *`xf86-video-vesa`*
