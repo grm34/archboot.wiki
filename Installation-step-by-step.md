@@ -33,13 +33,13 @@ In case of desktop environment, you can use the display manager of your choice i
 [![08_display.png](https://www.archboot.org/wiki/08_display.png)](https://www.archboot.org/wiki/08_display.png)
 
 ### VGA Driver
-Since **v2.8.6** user is able to use modsetting, in this case **no driver will be installed**.
+Since **v2.8.6** user is able to use **modsetting**, in this case **no driver will be installed**.
 In case of desktop environment, archboot will scan your VGA Controller(s) and purposed you to install proprietary or open source drivers:
 [![09_vga.png](https://www.archboot.org/wiki/09_vga.png)](https://www.archboot.org/wiki/09_vga.png)
 
 ### HDD Dedicated
 **WARNING!** Since **v2.8.1** "Do you wish to install Arch Linux on a dedicated disk?" will be prompted.
-**Enter NO only if partitions properly created and formated**.
+Enter NO only if **partitions properly created and formated**.
 Take a look at [Custom partitioning](https://github.com/grm34/archboot/wiki/Custom-Partitioning) for more information.
 **This option will skip format and partitions process**.
 
