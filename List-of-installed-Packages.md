@@ -2,9 +2,9 @@ All installed packages are listed here, no more no less.
 
 #### Arch Linux (system_apps)
 
-* Arch Linux: ```base base-devel linux-firmware```
+* Arch Linux: *`base base-devel linux-firmware`*
 
-* Kernel: ```linux | linux-hardened | linux-lts | linux-zen```
+* Kernel: *```linux | linux-hardened | linux-lts | linux-zen```*
 
 * Microcode (in case of Intel CPU): ```intel-ucode```
 
