@@ -58,4 +58,4 @@ Enter the desired size of required partitions, more information on partitioning 
 You are done! Partitions are mounted and swap activated, you can run the installation:
 [![13_mount.png](https://www.archboot.org/wiki/13_mount.png)](https://www.archboot.org/wiki/13_mount.png)
 
-**Telegram chat: t.me/archboot - Have fun, take care and give a star!**
+**Telegram chat: [t.me/archboot](t.me/archboot) - Have fun, take care and give a star!**
