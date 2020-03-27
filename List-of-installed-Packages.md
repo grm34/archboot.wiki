@@ -1,6 +1,6 @@
 All installed packages are listed here, no more no less.
 
-#### Arch Linux (system_apps)
+### Arch Linux (system_apps)
 
 * Arch Linux: *`base base-devel linux-firmware`*
 
@@ -12,7 +12,7 @@ All installed packages are listed here, no more no less.
 
 * Bootloader: *`grub os-prober gptfdisk efibootmgr`*
 
-#### Desktop Environment (desktop_apps)
+### Desktop Environment (desktop_apps)
 
 *Packages only installed if desired by user.*
 
@@ -46,7 +46,7 @@ All installed packages are listed here, no more no less.
 
 * Terminal: *`terminator`*
 
-#### Display Manager (display_apps)
+### Display Manager (display_apps)
 
 *Packages only installed if desired by user.*
 
@@ -60,7 +60,7 @@ All installed packages are listed here, no more no less.
 
 * Xdm = *`xdm`*
 
-#### VGA Drivers (vga_apps)
+### VGA Drivers (vga_apps)
 
 *Packages only installed if desired by user.*
 
