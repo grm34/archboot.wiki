@@ -4,90 +4,90 @@ All installed packages are listed here, no more no less.
 
 * Arch Linux: *`base base-devel linux-firmware`*
 
-* Kernel: *```linux | linux-hardened | linux-lts | linux-zen```*
+* Kernel: *`linux | linux-hardened | linux-lts | linux-zen`*
 
-* Microcode (in case of Intel CPU): ```intel-ucode```
+* Microcode (in case of Intel CPU): *`intel-ucode`*
 
-* Network: ```ntp networkmanager wget nmap rp-pppoe dhclient iw wpa_supplicant wireless_tools git```
+* Network: *`ntp networkmanager wget nmap rp-pppoe dhclient iw wpa_supplicant wireless_tools git`*
 
-* Bootloader: ```grub os-prober gptfdisk efibootmgr```
+* Bootloader: *`grub os-prober gptfdisk efibootmgr`*
 
 #### Desktop Environment (desktop_apps)
 
-* Gnome: ```gnome gnome-extra```
+* Gnome: *`gnome gnome-extra`*
 
-* Kde: ```plasma kde-applications```
+* Kde: *`plasma kde-applications`*
 
-* Lxde: ```lxde```
+* Lxde: *`lxde`*
 
-* Xfce: ```xfce4 xfce4-goodies```
+* Xfce: *`xfce4 xfce4-goodies`*
 
-* Deepin: ```deepin deepin-extra```
+* Deepin: *`deepin deepin-extra`*
 
-* Cinnamon: ```cinnamon```
+* Cinnamon: *`cinnamon`*
 
-* Budgie: ```budgie-desktop```
+* Budgie: *`budgie-desktop`*
 
-* Enlightenment: ```enlightenment```
+* Enlightenment: *`enlightenment`*
 
-* Mate: ```mate mate-extra```
+* Mate: *`mate mate-extra`*
 
-* Lxqt: ```lxqt```
+* Lxqt: *`lxqt`*
 
 ____ **Required Packages by Desktop Environment** ____
 
-* Xorg: ```xorg-server```
+* Xorg: *`xorg-server`*
 
-* Fonts: ```xorg-fonts-type1 ttf-dejavu font-bh-ttf font-bitstream-speedo gsfonts sdl_ttf ttf-bitstream-vera ttf-liberation ttf-freefont ttf-arphic-uming ttf-baekmuk```
+* Fonts: *`xorg-fonts-type1 ttf-dejavu font-bh-ttf font-bitstream-speedo gsfonts sdl_ttf ttf-bitstream-vera ttf-liberation ttf-freefont ttf-arphic-uming ttf-baekmuk`*
 
-* NumLock: ```numlockx```
+* NumLock: *`numlockx`*
 
-* Terminal: ```terminator```
+* Terminal: *`terminator`*
 
 #### Display Manager (display_apps)
 
-* Gdm = ```gdm```
+* Gdm = *`gdm`*
 
-* LightDM = ```lightdm```
+* LightDM = *`lightdm`*
 
-* Sddm = ```sddm```
+* Sddm = *`sddm`*
 
-* Lxdm = ```lxdm```
+* Lxdm = *`lxdm`*
 
-* Xdm = ```xdm```
+* Xdm = *`xdm`*
 
 #### VGA Drivers (vga_apps) (only installed if modsetting off)
 
-* Default Driver: ```xf86-video-vesa```
+* Default Driver: *`xf86-video-vesa`*
 
 ____ **INTEL Open Source** ____
 
-* Driver: ```xf86-video-intel```
+* Driver: *`xf86-video-intel`*
 
-* OpenGL: ```mesa```
+* OpenGL: *`mesa`*
 
-* Hardware Acceleration: ```vulkan-intel libva-intel-driver libvdpau-va-gl```
+* Hardware Acceleration: *`vulkan-intel libva-intel-driver libvdpau-va-gl`*
 
 ____ **ATi/AMD Open Source** ____
 
-* Driver: ```xf86-video-ati xf86-video-amdgpu```
+* Driver: *`xf86-video-ati xf86-video-amdgpu`*
 
-* OpenGL: ```mesa```
+* OpenGL: *`mesa`*
 
-* Hardware Acceleration: ```vulkan-radeon libva-mesa-driver mesa-vdpau```
+* Hardware Acceleration: *`vulkan-radeon libva-mesa-driver mesa-vdpau`*
 
 ____ **Nvidia Open Source** ____
 
-* Driver: ```xf86-video-nouveau```
+* Driver: *`xf86-video-nouveau`*
 
-* OpenGL: ```mesa```
+* OpenGL: *`mesa`*
 
-* Hardware Acceleration: ```libva-vdpau-driver mesa-vdpau```
+* Hardware Acceleration: *`libva-vdpau-driver mesa-vdpau`*
 
 ____ **Nvidia Proprietary** ____
 
-* Driver: ```nvidia```
+* Driver: *`nvidia`*
 
-* OpenGL: ```nvidia-utils```
+* OpenGL: *`nvidia-utils`*
 
-* Hardware Acceleration: ```libva-vdpau-driver```
+* Hardware Acceleration: *`libva-vdpau-driver`*
