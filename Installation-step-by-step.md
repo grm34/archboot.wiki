@@ -34,7 +34,7 @@ In case of desktop environment, you can use the display manager of your choice i
 ## VGA Driver
 In case of desktop environment, archboot will scan your VGA Controller(s) and purposed you to install proprietary or open source drivers:
 [![09_vga.png](https://www.archboot.org/wiki/09_vga.png)](https://www.archboot.org/wiki/09_vga.png)
-**Note:** since **v2.8.6** you are able to use **modsetting**, in this case **no driver will be installed**.
+**Note:** since **v2.8.6** you are able to use **kernel mode setting**, in this case **no driver will be installed**.
 
 ## HDD Dedicated
 Enter the HDD where you want to install Arch Linux (e.g., for */dev/sda* enter `sda`):
