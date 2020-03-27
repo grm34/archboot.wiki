@@ -38,8 +38,6 @@ All installed packages are listed here, no more no less.
 
 ____ **Required Packages by Desktop Environment** ____
 
-*Packages only installed if desired by user.*
-
 * Xorg: *`xorg-server`*
 
 * Fonts: *`xorg-fonts-type1 ttf-dejavu font-bh-ttf font-bitstream-speedo gsfonts sdl_ttf ttf-bitstream-vera ttf-liberation ttf-freefont ttf-arphic-uming ttf-baekmuk`*
@@ -68,7 +66,7 @@ ____ **Required Packages by Desktop Environment** ____
 
 * Default Driver: *`xf86-video-vesa`*
 
-____ **INTEL Open Source** ____
+*____ **INTEL Open Source** ____*
 
 * Driver: *`xf86-video-intel`*
 
