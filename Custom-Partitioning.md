@@ -4,5 +4,5 @@ If your plan is to install Arch Linux on more than one disk or if you don't want
 
      SYSTEM......: /mnt
      BOOT........: /mnt/boot
-     SWAP........: no mount point
+     SWAP........: no mountpoint
      HOME........: /mnt/home
