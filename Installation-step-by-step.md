@@ -7,7 +7,7 @@ Enter the language code of your choice, full list is available [here](https://gi
 [![02_language.png](https://www.archboot.org/wiki/02_language.png)](https://www.archboot.org/wiki/02_language.png)
 
 ### TimeZone
-Enter the region code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/TimeZone-code), for example to set timezone in *UTC+1* type `Europe/Paris`:
+Enter the region code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/TimeZone-code), for example to set timezone in **UTC+1** type `Europe/Paris`:
 [![03_timezone.png](https://www.archboot.org/wiki/03_timezone.png)](https://www.archboot.org/wiki/03_timezone.png)
 **Note:** since **v2.8.4** timezone is auto detected according to your IP.
 
@@ -41,7 +41,7 @@ Enter the HDD where you want to install Arch Linux, example for /dev/sda enter `
 [![10_disk.png](https://www.archboot.org/wiki/10_disk.png)](https://www.archboot.org/wiki/10_disk.png)
 **Warning:** since **v2.8.1** "Do you wish to install Arch Linux on a dedicated disk?" will be prompted.
 Enter NO only if **partitions properly created and formated**.
-Take a look at [Custom partitioning](https://github.com/grm34/archboot/wiki/Custom-Partitioning) for more information.
+More information is available [here](https://github.com/grm34/archboot/wiki/Custom-Partitioning).
 **This option will skip format and partitions process**.
 
 ### Format
