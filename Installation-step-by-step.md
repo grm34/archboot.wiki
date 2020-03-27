@@ -3,7 +3,7 @@ Welcome in archboot, please enter **yes** to start downloading sources!
 [![01_sources.png](https://www.archboot.org/wiki/01_sources.png)](https://www.archboot.org/wiki/01_sources.png)
 
 ## Language
-Enter the language code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/Language-code) (e.g., for french enter `fr_FR`):
+Enter the language code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/Language-code) (e.g., for **french** enter `fr_FR`):
 [![02_language.png](https://www.archboot.org/wiki/02_language.png)](https://www.archboot.org/wiki/02_language.png)
 
 ## TimeZone
@@ -37,7 +37,7 @@ In case of desktop environment, archboot will scan your VGA Controller(s) and pu
 **Note:** since **v2.8.6** you are able to use **modsetting**, in this case **no driver will be installed**.
 
 ## HDD Dedicated
-Enter the HDD where you want to install Arch Linux (e.g., for /dev/sda enter `sda`):
+Enter the HDD where you want to install Arch Linux (e.g., for */dev/sda* enter `sda`):
 [![10_disk.png](https://www.archboot.org/wiki/10_disk.png)](https://www.archboot.org/wiki/10_disk.png)
 **Warning:** since **v2.8.1** "Do you wish to install Arch Linux on a dedicated disk?" will be prompted.
 Enter NO only if **partitions properly created and formated**.
