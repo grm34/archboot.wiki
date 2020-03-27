@@ -20,7 +20,7 @@ Enter a secure password for the administrator, it's normal that nothing shows up
 [![05_root.png](https://www.archboot.org/wiki/05_root.png)](https://www.archboot.org/wiki/05_root.png)
 
 ## User
-Enter username of your choice and if you want to give him full power *(granted ALL to sudoers and added to all groups)*:
+Enter username of your choice and if you want to give him full power *(granted in sudoers and added to all groups)*:
 [![06_user.png](https://www.archboot.org/wiki/06_user.png)](https://www.archboot.org/wiki/06_user.png)
 
 ## Desktop Environment
