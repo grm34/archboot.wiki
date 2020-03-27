@@ -1,4 +1,4 @@
-### Start archboot
+### Download sources
 Welcome in archboot, please enter **yes** to start downloading sources!
 [![01_sources.png](https://www.archboot.org/wiki/01_sources.png)](https://www.archboot.org/wiki/01_sources.png)
 
