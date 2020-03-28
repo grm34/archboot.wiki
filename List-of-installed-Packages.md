@@ -4,7 +4,7 @@ All installed packages are listed here, no more no less.
 
 * Arch Linux: *`base base-devel linux-firmware`*
 
-* Kernel: *`linux | linux-hardened | linux-lts | linux-zen`*
+* Kernel: *`(linux | linux-hardened | linux-lts | linux-zen)`*
 
 * Microcode (in case of Intel CPU): *`intel-ucode`*
 
@@ -92,7 +92,7 @@ All installed packages are listed here, no more no less.
 
 *____ **Nvidia Proprietary** ____*
 
-* Driver: *`nvidia | nvidia-lts | nvidia-dkms`*
+* Driver: *`(nvidia | nvidia-lts | nvidia-dkms) nvidia-settings`*
 
 * OpenGL: *`nvidia-utils`*
 
