@@ -92,7 +92,7 @@ All installed packages are listed here, no more no less.
 
 *____ **Nvidia Proprietary** ____*
 
-* Driver: *`nvidia`*
+* Driver: *`nvidia | nvidia-lts | nvidia-dkms`*
 
 * OpenGL: *`nvidia-utils`*
 
