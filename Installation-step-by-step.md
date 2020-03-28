@@ -6,8 +6,8 @@ Welcome in **archboot**, please enter **yes** to start downloading sources!
 Enter the language code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/Language-code) (e.g., for **french** enter `fr_FR`):
 [![02_language.png](https://www.archboot.org/wiki/02_language.png)](https://www.archboot.org/wiki/02_language.png)
 
-## TimeZone
-Enter the region code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/TimeZone-code) (e.g., for **UTC+1** enter `Europe/Paris`):
+## Timezone
+Enter the timezone code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/TimeZone-code) (e.g., for **UTC+1** enter `Europe/Paris`):
 [![03_timezone.png](https://www.archboot.org/wiki/03_timezone.png)](https://www.archboot.org/wiki/03_timezone.png)
 **Note:** since **v2.8.4** timezone is auto detected according to your IP.
 
@@ -16,7 +16,7 @@ Enter hostname of your choice (e.g., `my_computer`):
 [![04_hostname.png](https://www.archboot.org/wiki/04_hostname.png)](https://www.archboot.org/wiki/04_hostname.png)
 
 ## Root
-Enter a secure password for the administrator, it's normal that nothing shows up typing password, for security reasons there is no feedback of passwords given in linux terminal:
+Enter a secure password for the administrator *(it's normal that nothing shows up typing password, for security reasons there is no feedback of passwords given in linux terminal)*:
 [![05_root.png](https://www.archboot.org/wiki/05_root.png)](https://www.archboot.org/wiki/05_root.png)
 
 ## User
@@ -28,21 +28,21 @@ If you want to install a desktop environment, you can select here the one you li
 [![07_desktop.png](https://www.archboot.org/wiki/07_desktop.png)](https://www.archboot.org/wiki/07_desktop.png)
 
 ## Display Manager
-In case of desktop environment, you can use the display manager of your choice instead of the default desktop one:
+In case of desktop environment, you can use the display manager of your choice *(instead of the default desktop one)*:
 [![08_display.png](https://www.archboot.org/wiki/08_display.png)](https://www.archboot.org/wiki/08_display.png)
 
 ## VGA Driver
-In case of desktop environment, archboot will scan your VGA Controller(s) and purposed you to install proprietary or open source drivers:
+In case of desktop environment, archboot will scan 3D VGA Controller(s) and purposed you to install proprietary or open source drivers:
 [![09_vga.png](https://www.archboot.org/wiki/09_vga.png)](https://www.archboot.org/wiki/09_vga.png)
 **Note:** since **v2.8.6** you are able to use **kernel mode setting**, in this case **no driver will be installed**.
 
 ## HDD Dedicated
 Enter the HDD where you want to install Arch Linux (e.g., for */dev/sda* enter `sda`):
 [![10_disk.png](https://www.archboot.org/wiki/10_disk.png)](https://www.archboot.org/wiki/10_disk.png)
-**Warning:** since **v2.8.1** "Do you wish to install Arch Linux on a dedicated disk?" will be prompted.
+**Warning:** since **v2.8.1** *"Do you wish to install Arch Linux on a dedicated disk?"* will be prompted.
 Enter NO only if **partitions properly created and formated**.
 More information is available [here](https://github.com/grm34/archboot/wiki/Custom-Partitioning).
-This option will skip format and partitions process.
+*This option will skip format and partitions process.*
 
 ## Format disk
 Format the disk. **Warning:** this will format the entire drive, **all data will be lost**:
