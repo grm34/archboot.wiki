@@ -1,24 +1,24 @@
 All installed packages are listed here, no more no less.
 
-### Arch Linux (system_apps)
+### Arch Linux
 
 * Arch Linux: *`base base-devel linux-firmware`*
 
-* Kernel (the one you like):
+* Kernel *(the one you like)*:
   * *`linux`*
   * *`linux-hardened`*
   * *`linux-lts`*
   * *`linux-zen`*
 
-* Microcode (Intel CPU only): *`intel-ucode`*
+* Microcode *(Intel CPU only)*: *`intel-ucode`*
 
-* Network: *`ntp networkmanager wget nmap rp-pppoe dhclient iw wpa_supplicant wireless_tools git`*
+* Network:
+  * *`ntp networkmanager wget nmap dhclient git`*
+  * *`iw rp-pppoe wpa_supplicant wireless_tools`*
 
 * Bootloader: *`grub os-prober gptfdisk efibootmgr`*
 
-### Desktop Environment (desktop_apps)
-
-*Packages only installed if desired by user.*
+### Desktop Environment *(the one you like or none)*
 
 * Gnome: *`gnome gnome-extra`*
 
@@ -40,7 +40,7 @@ All installed packages are listed here, no more no less.
 
 * Lxqt: *`lxqt`*
 
-*____ **Required Packages by Desktop Environment** ____*
+*____ **Required Packages** ____*
 
 * Xorg: *`xorg-server`*
 
@@ -50,9 +50,7 @@ All installed packages are listed here, no more no less.
 
 * Terminal: *`terminator`*
 
-### Display Manager (display_apps)
-
-*Packages only installed if desired by user.*
+### Display Manager *(the one you like or none)*
 
 * Gdm = *`gdm`*
 
@@ -64,9 +62,7 @@ All installed packages are listed here, no more no less.
 
 * Xdm = *`xdm`*
 
-### VGA Drivers (vga_apps)
-
-*Packages only installed if desired by user.*
+### VGA Drivers *(if desktop environment only)*
 
 * Default Driver: *`xf86-video-vesa`*
 
