@@ -10,7 +10,3 @@
 * [Custom Partitioning](https://github.com/grm34/archboot/wiki/Custom-Partitioning)
 * [Custom Linux Kernel](https://github.com/grm34/archboot/wiki/Custom-Linux-Kernel)
 * [List of installed Packages](https://github.com/grm34/archboot/wiki/List-of-installed-Packages)
-
-[![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com)
-[![forthebadge](https://forthebadge.com/images/badges/for-you.svg)](https://forthebadge.com)
-[![forthebadge](https://forthebadge.com/images/badges/its-not-a-lie-if-you-believe-it.svg)](https://forthebadge.com)
