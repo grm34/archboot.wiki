@@ -37,7 +37,7 @@ In case of desktop environment, archboot will scan 3D VGA Controller(s) and purp
 **Note:** since **v2.8.6** you are able to use **kernel mode setting**, in this case **no driver will be installed**.
 
 ## HDD Dedicated
-Enter the HDD where you want to install Arch Linux (e.g., for */dev/sda* enter *`sda`*):
+Enter the HDD where you want to install Arch Linux (e.g., for **/dev/sda** enter *`sda`*):
 [![10_disk.png](https://www.archboot.org/wiki/10_disk.png)](https://www.archboot.org/wiki/10_disk.png)
 **Warning:** since **v2.8.1** *"Do you wish to install Arch Linux on a dedicated disk?"* will be prompted.
 Enter NO only if **partitions properly created and formated**.
