@@ -4,9 +4,13 @@ All installed packages are listed here, no more no less.
 
 * Arch Linux: *`base base-devel linux-firmware`*
 
-* Kernel: *`(linux | linux-hardened | linux-lts | linux-zen)`*
+* Kernel (the one you like):
+  * *`linux`*
+  * *`linux-hardened`*
+  * *`linux-lts`*
+  * *`linux-zen`*
 
-* Microcode (in case of Intel CPU): *`intel-ucode`*
+* Microcode (Intel CPU only): *`intel-ucode`*
 
 * Network: *`ntp networkmanager wget nmap rp-pppoe dhclient iw wpa_supplicant wireless_tools git`*
 
@@ -66,7 +70,7 @@ All installed packages are listed here, no more no less.
 
 * Default Driver: *`xf86-video-vesa`*
 
-*____ **INTEL Open Source** ____*
+*____ **INTEL** ____*
 
 * Driver: *`xf86-video-intel`*
 
@@ -74,7 +78,7 @@ All installed packages are listed here, no more no less.
 
 * Hardware Acceleration: *`vulkan-intel libva-intel-driver libvdpau-va-gl`*
 
-*____ **ATi/AMD Open Source** ____*
+*____ **ATi/AMD** ____*
 
 * Driver: *`xf86-video-ati xf86-video-amdgpu`*
 
@@ -92,7 +96,12 @@ All installed packages are listed here, no more no less.
 
 *____ **Nvidia Proprietary** ____*
 
-* Driver: *`(nvidia | nvidia-lts | nvidia-dkms) nvidia-settings`*
+* Driver (matching kernel):
+  * *`nvidia`*
+  * *`nvidia-lts`*
+  * *`nvidia-dkms`*
+
+* Control panel: *`nvidia-settings`*
 
 * OpenGL: *`nvidia-utils`*
 
