@@ -1,5 +1,3 @@
-# [![archboot](https://www.archboot.org/assets/images/logo.png)](https://www.archboot.org)
-
 # Welcome in the archboot wiki!
 
 * [Installation step by step](https://github.com/grm34/archboot/wiki/Installation-step-by-step)
