@@ -3,16 +3,16 @@ Welcome in **archboot**, please enter **yes** to start downloading sources!
 [![01_sources.png](https://www.archboot.org/wiki/01_sources.png)](https://www.archboot.org/wiki/01_sources.png)
 
 ## Language
-Enter the language code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/Language-code) (e.g., for **french** enter *`fr_FR`*):
+Enter the language code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/Language-code) *(e.g., for **french** enter `fr_FR`)*:
 [![02_language.png](https://www.archboot.org/wiki/02_language.png)](https://www.archboot.org/wiki/02_language.png)
 
 ## Timezone
-Enter the timezone code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/Timezone-code) (e.g., for **UTC+1** enter *`Europe/Paris`*):
+Enter the timezone code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/Timezone-code) *(e.g., for **UTC+1** enter `Europe/Paris`)*:
 [![03_timezone.png](https://www.archboot.org/wiki/03_timezone.png)](https://www.archboot.org/wiki/03_timezone.png)
 **Note:** since **v2.8.4** timezone is auto detected according to your IP.
 
 ## Hostname
-Enter hostname of your choice (e.g., *`my_favorite_computer`*):
+Enter hostname of your choice *(e.g., `my_favorite_computer`)*:
 [![04_hostname.png](https://www.archboot.org/wiki/04_hostname.png)](https://www.archboot.org/wiki/04_hostname.png)
 
 ## Root
@@ -37,7 +37,7 @@ In case of desktop environment, archboot will scan 3D VGA Controller(s) and purp
 **Note:** since **v2.8.6** you are able to use **kernel mode setting**, in this case **no driver will be installed**.
 
 ## HDD Dedicated
-Enter the HDD where you want to install Arch Linux (e.g., for **/dev/sda** enter *`sda`*):
+Enter the HDD where you want to install Arch Linux *(e.g., for **/dev/sda** enter `sda`)*:
 [![10_disk.png](https://www.archboot.org/wiki/10_disk.png)](https://www.archboot.org/wiki/10_disk.png)
 **Warning:** since **v2.8.1** *"Do you wish to install Arch Linux on a dedicated disk?"* will be prompted.
 Enter NO only if **partitions properly created and formated**.
