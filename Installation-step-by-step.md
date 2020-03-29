@@ -20,7 +20,7 @@ Enter a secure password for the system administrator *(it's normal that nothing 
 [![05_root.png](https://www.archboot.org/wiki/05_root.png)](https://www.archboot.org/wiki/05_root.png)
 
 ## User
-Enter the username of your choice and let archboot know if you want or not to give him full rights *(user will be enabled in sudoers and will be added to all groups)*
+Enter the username of your choice and let archboot know if you want or not to give this user him full rights *(user will be enabled in sudoers and will be added to all groups)*
 [![06_user.png](https://www.archboot.org/wiki/06_user.png)](https://www.archboot.org/wiki/06_user.png)
 
 ## Desktop Environment
@@ -55,7 +55,7 @@ Enter the desired size of required partitions, more information on partitioning 
 **Note:** if custom partitioning, only mountpoints (e.g., sda1, nvme0n4) will be prompted.
 
 ## Mount
-You are done! Partitions are mounted and swap activated, you can run the installation:
+You are done! Partitions are mounted and swap activated, you can run the installation
 [![13_mount.png](https://www.archboot.org/wiki/13_mount.png)](https://www.archboot.org/wiki/13_mount.png)
 
 **Telegram chat: [t.me/archboot](t.me/archboot) - Have fun, take care and give a star!**
