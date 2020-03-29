@@ -12,7 +12,7 @@ Enter the timezone code of your choice, full list is available [here](https://gi
 **Note:** since **v2.8.4** timezone is auto detected according to your IP.
 
 ## Hostname
-Enter hostname of your choice *(e.g., `my_favorite_computer`)*
+Enter the hostname of your choice *(e.g., `my_favorite_computer`)*
 [![04_hostname.png](https://www.archboot.org/wiki/04_hostname.png)](https://www.archboot.org/wiki/04_hostname.png)
 
 ## Root
