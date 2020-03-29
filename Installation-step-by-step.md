@@ -45,7 +45,7 @@ More information is available [here](https://github.com/grm34/archboot/wiki/Cust
 **This option will skip format and partitions process**.
 
 ## Format disk
-Format the disk. **Warning:** this will format the entire drive, **all data will be lost**
+**Warning:** this will format the entire drive, **all data will be lost**
 [![11_format.png](https://www.archboot.org/wiki/11_format.png)](https://www.archboot.org/wiki/11_format.png)
 **Note:** skipped if custom partitioning.
 
