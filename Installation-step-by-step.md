@@ -12,15 +12,15 @@ Enter timezone code of your choice, full list is available [here](https://github
 **Note:** since **v2.8.4** timezone is auto detected according to your IP.
 
 ## Hostname
-Enter the hostname of your choice *(e.g., `my_favorite_computer`)*
+Enter computer hostname of your choice *(e.g., `my_favorite_computer`)*
 [![04_hostname.png](https://www.archboot.org/wiki/04_hostname.png)](https://www.archboot.org/wiki/04_hostname.png)
 
 ## Root
-Enter a secure password for the administrator *(it's normal that nothing shows up typing password, for security reasons there is no feedback of passwords given in linux terminal)*
+Enter a secure password for the system administrator *(it's normal that nothing shows up typing password, for security reasons there is no feedback of passwords given in linux terminal)*
 [![05_root.png](https://www.archboot.org/wiki/05_root.png)](https://www.archboot.org/wiki/05_root.png)
 
 ## User
-Enter username of your choice and if you want to give him full power *(granted in sudoers and added to all groups)*
+Enter the username of your choice and confirm if you want to give him full power *(granted in sudoers and added to all groups)*
 [![06_user.png](https://www.archboot.org/wiki/06_user.png)](https://www.archboot.org/wiki/06_user.png)
 
 ## Desktop Environment
