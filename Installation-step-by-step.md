@@ -40,9 +40,9 @@ In case of desktop environment, you will be able to install proprietary or opens
 Enter the HDD where you want to install Arch Linux *(e.g., for **/dev/sda** enter `sda`)*
 [![10_disk.png](https://www.archboot.org/wiki/10_disk.png)](https://www.archboot.org/wiki/10_disk.png)
 **Warning:** since **v2.8.1** *"Do you wish to install Arch Linux on a dedicated disk?"* will be prompted.
-Enter NO only if **partitions properly created and formated**.
+Enter NO only if partitions properly created and formated.
 More information is available [here](https://github.com/grm34/archboot/wiki/Custom-Partitioning).
-*This option will skip format and partitions process.*
+**This option will skip format and partitions process**.
 
 ## Format disk
 Format the disk. **Warning:** this will format the entire drive, **all data will be lost**
