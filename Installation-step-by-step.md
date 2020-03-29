@@ -20,7 +20,7 @@ Enter a secure password for the system administrator *(it's normal that nothing 
 [![05_root.png](https://www.archboot.org/wiki/05_root.png)](https://www.archboot.org/wiki/05_root.png)
 
 ## User
-Enter the username of your choice and confirm if you want to give him full power *(he will be granted in sudoers and will be added to all groups)*
+Enter the username of your choice and confirm if you want or not to give him full rights *(user will be granted in sudoers and will be added to all groups)*
 [![06_user.png](https://www.archboot.org/wiki/06_user.png)](https://www.archboot.org/wiki/06_user.png)
 
 ## Desktop Environment
