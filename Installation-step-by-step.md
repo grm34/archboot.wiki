@@ -28,11 +28,11 @@ If you want to install a desktop environment, you can select here the one you li
 [![07_desktop.png](https://www.archboot.org/wiki/07_desktop.png)](https://www.archboot.org/wiki/07_desktop.png)
 
 ## Display Manager
-In case of desktop environment, you can use the display manager of your choice *(instead of the default desktop one)*
+In case of desktop environment, you can use the display manager of your choice *(instead of the default desktop environment one)*
 [![08_display.png](https://www.archboot.org/wiki/08_display.png)](https://www.archboot.org/wiki/08_display.png)
 
 ## VGA Driver
-In case of desktop environment, archboot will scan 3D VGA Controller(s) and purposed you to install proprietary or open source drivers
+In case of desktop environment, archboot will scan VGA Controller and purposed to install proprietary or opensource drivers
 [![09_vga.png](https://www.archboot.org/wiki/09_vga.png)](https://www.archboot.org/wiki/09_vga.png)
 **Note:** since **v2.8.6** you are able to use **kernel mode setting**, in this case **no driver will be installed**.
 
