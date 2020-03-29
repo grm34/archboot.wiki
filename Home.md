@@ -1,4 +1,4 @@
-# Welcome in the archboot wiki!
+# Welcome in the wiki!
 
 * [Installation step by step](https://github.com/grm34/archboot/wiki/Installation-step-by-step)
 * [Desktop Environment](https://github.com/grm34/archboot/wiki/Desktop-Environment)
