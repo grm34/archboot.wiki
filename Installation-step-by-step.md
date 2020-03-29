@@ -52,7 +52,7 @@ Format the disk. **Warning:** this will format the entire drive, **all data will
 ## Partitioning
 Enter the desired size of required partitions, more information on partitioning is available [here](https://wiki.archlinux.org/index.php/partitioning)
 [![12_partitions.png](https://www.archboot.org/wiki/12_partitions.png)](https://www.archboot.org/wiki/12_partitions.png)
-**Note:** if custom partitioning, only mountpoints will be prompted.
+**Note:** if custom partitioning, only mountpoints (e.g., sda1, nvme0n4) will be prompted.
 
 ## Mount
 You are done! Partitions are mounted and swap activated, you can run the installation:
