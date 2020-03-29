@@ -3,11 +3,11 @@ Welcome in **archboot**, please enter **yes** to start downloading sources!
 [![01_sources.png](https://www.archboot.org/wiki/01_sources.png)](https://www.archboot.org/wiki/01_sources.png)
 
 ## Language
-Enter the language code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/Language-code) *(e.g., for **french** enter `fr_FR`)*
+Enter the language code of your choice *(e.g., for **french** enter `fr_FR`)*
 [![02_language.png](https://www.archboot.org/wiki/02_language.png)](https://www.archboot.org/wiki/02_language.png)
 
 ## Timezone
-Enter timezone code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/Timezone-code) *(e.g., for **UTC+1** enter `Europe/Paris`)*
+Enter timezone code of your choice *(e.g., for **UTC+1** enter `Europe/Paris`)*
 [![03_timezone.png](https://www.archboot.org/wiki/03_timezone.png)](https://www.archboot.org/wiki/03_timezone.png)
 **Note:** since **v2.8.4** timezone is auto detected according to your IP.
 
@@ -20,7 +20,7 @@ Enter a secure password for the system administrator *(it's normal that nothing 
 [![05_root.png](https://www.archboot.org/wiki/05_root.png)](https://www.archboot.org/wiki/05_root.png)
 
 ## User
-Enter the username of your choice and confirm if you want or not to give him full rights *(user will be enabled in sudoers and will be added to all groups)*
+Enter the username of your choice and let archboot know if you want or not to give him full rights *(user will be enabled in sudoers and will be added to all groups)*
 [![06_user.png](https://www.archboot.org/wiki/06_user.png)](https://www.archboot.org/wiki/06_user.png)
 
 ## Desktop Environment
@@ -28,11 +28,11 @@ If you want to install a desktop environment, you can select here the one you li
 [![07_desktop.png](https://www.archboot.org/wiki/07_desktop.png)](https://www.archboot.org/wiki/07_desktop.png)
 
 ## Display Manager
-In case of desktop environment, you can use the display manager of your choice *(instead of the default desktop environment one)*
+In case of desktop environment, you can use the display manager of your choice
 [![08_display.png](https://www.archboot.org/wiki/08_display.png)](https://www.archboot.org/wiki/08_display.png)
 
 ## VGA Driver
-In case of desktop environment, archboot will scan VGA Controller and purposed to install proprietary or opensource drivers
+In case of desktop environment, you will be able to install proprietary or opensource drivers
 [![09_vga.png](https://www.archboot.org/wiki/09_vga.png)](https://www.archboot.org/wiki/09_vga.png)
 **Note:** since **v2.8.6** you are able to use **kernel mode setting**, in this case **no driver will be installed**.
 
