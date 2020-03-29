@@ -7,7 +7,7 @@ Enter the language code of your choice, full list is available [here](https://gi
 [![02_language.png](https://www.archboot.org/wiki/02_language.png)](https://www.archboot.org/wiki/02_language.png)
 
 ## Timezone
-Enter the timezone code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/TimeZone-code) (e.g., for **UTC+1** enter *`Europe/Paris`*):
+Enter the timezone code of your choice, full list is available [here](https://github.com/grm34/archboot/wiki/Timezone-code) (e.g., for **UTC+1** enter *`Europe/Paris`*):
 [![03_timezone.png](https://www.archboot.org/wiki/03_timezone.png)](https://www.archboot.org/wiki/03_timezone.png)
 **Note:** since **v2.8.4** timezone is auto detected according to your IP.
 
