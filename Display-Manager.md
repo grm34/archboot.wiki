@@ -8,9 +8,9 @@ If your plan is to use custom display manager instead of the default one of the 
 ```
 Default Display Manager:
 
-GDM: Gnome / Budgie / Cinnamon / Mate
-LIGHTDM: Deepin / Enlightenment
-SDDM: KDE
-LXDM: Xfce4 / Lxde / Lxqt
+GDM........: Gnome / Budgie / Cinnamon / Mate
+LIGHTDM....: Deepin / Enlightenment
+SDDM.......: KDE
+LXDM.......: Xfce4 / Lxde / Lxqt
 ```
 More information on display manager is available [here](https://wiki.archlinux.org/index.php/Display_manager).
