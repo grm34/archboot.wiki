@@ -12,3 +12,4 @@ Required partitions:
 SYSTEM......: /mnt
 BOOT........: /mnt/boot
 ```
+More information on partitioning is available [here](https://wiki.archlinux.org/index.php/Partitioning).
