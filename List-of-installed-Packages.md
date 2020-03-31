@@ -2,7 +2,7 @@ All installed packages are listed here, no more no less.
 
 ### Arch Linux
 
-* Arch Linux: *`base base-devel linux-firmware`*
+* Base system: *`base base-devel linux-firmware`*
 
 * Kernel *(the one you like)*:
   * *`linux`*
