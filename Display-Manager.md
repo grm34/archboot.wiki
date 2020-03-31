@@ -13,4 +13,4 @@ LIGHTDM: Deepin / Enlightenment
 SDDM: KDE
 LXDM: Xfce4 / Lxde / Lxqt
 ```
-More information on display manager is available [here](Do not forget, **UEFI boot requires fat32** filesystem.).
+More information on display manager is available [here](https://wiki.archlinux.org/index.php/Display_manager).
