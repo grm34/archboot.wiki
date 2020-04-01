@@ -11,4 +11,5 @@ If your plan is to install a desktop environment, archboot already support:
 * [MATE](https://wiki.archlinux.org/index.php/MATE)
 * [LXQt](https://wiki.archlinux.org/index.php/LXQt)
 
+According to the chosen one and in order to get complete support, additional packages may be required.
 More information on desktop environment is available [here](https://wiki.archlinux.org/index.php/Desktop_environment).
