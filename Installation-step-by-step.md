@@ -23,7 +23,7 @@ Enter a secure password for the system administrator *(it's normal that nothing 
 Enter the username of your choice and let archboot know if you want or not to give this user full rights *(in this case user will be enabled in sudoers and will be added to all groups)*
 [![06_user.png](https://www.archboot.org/wiki/06_user.png)](https://www.archboot.org/wiki/06_user.png)
 
-## Select one desktop environment if you want to
+## Select one desktop environment (if you want to)
 If you want to install a desktop environment, you can select here the one you like
 [![07_desktop.png](https://www.archboot.org/wiki/07_desktop.png)](https://www.archboot.org/wiki/07_desktop.png)
 
@@ -36,15 +36,15 @@ In case of desktop environment, you will be able to install proprietary or opens
 [![09_vga.png](https://www.archboot.org/wiki/09_vga.png)](https://www.archboot.org/wiki/09_vga.png)
 **Note:** since **v2.8.6** you are able to use **kernel mode setting**, in this case **no driver will be installed**.
 
-## Set the disk to use
-Enter the HDD where you want to install Arch Linux *(e.g., for **/dev/sda** enter `sda`)*
+## Set the drive to use
+Enter the drive where you want to install Arch Linux *(e.g., for **/dev/sda** enter `sda`)*
 [![10_disk.png](https://www.archboot.org/wiki/10_disk.png)](https://www.archboot.org/wiki/10_disk.png)
-**Warning:** since **v2.8.1** *"Do you wish to install Arch Linux on a dedicated disk?"* will be prompted.
+**Warning:** since **v2.8.1** *"Do you wish to install Arch Linux on a dedicated drive?"* will be asked.
 Enter NO only if partitions properly created and formated.
 More information is available [here](https://github.com/grm34/archboot/wiki/Custom-Partitioning).
 **This option will skip format and partitions process**.
 
-## Format the disk
+## Format the drive
 **Warning:** this will format the entire drive, **all data will be lost**
 [![11_format.png](https://www.archboot.org/wiki/11_format.png)](https://www.archboot.org/wiki/11_format.png)
 **Note:** skipped if custom partitioning.
@@ -52,7 +52,7 @@ More information is available [here](https://github.com/grm34/archboot/wiki/Cust
 ## Partitioning
 Enter the desired size of required partitions, more information on partitioning is available [here](https://wiki.archlinux.org/index.php/partitioning)
 [![12_partitions.png](https://www.archboot.org/wiki/12_partitions.png)](https://www.archboot.org/wiki/12_partitions.png)
-**Note:** if custom partitioning, only mountpoints (e.g., sda1, nvme0n4) will be prompted.
+**Note:** if custom partitioning, only drive ID (e.g., sda1, nvme0n4) required.
 
 ## Mounting
 You are done! Partitions are mounted and swap activated, you can run the installation
