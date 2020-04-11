@@ -32,7 +32,7 @@ In case of desktop environment, you can use the display manager of your choice
 [![08_display.png](https://www.archboot.org/wiki/08_display.png)](https://www.archboot.org/wiki/08_display.png)
 
 ## VGA Driver - modsetting, opensource or proprietary?
-In case of desktop environment, you will be able to install proprietary or opensource drivers
+In case of desktop environment, you can install VGA drivers (proprietary support for nvidia)
 [![09_vga.png](https://www.archboot.org/wiki/09_vga.png)](https://www.archboot.org/wiki/09_vga.png)
 **Note:** since **v2.8.6** you are able to use **kernel mode setting**, in this case **no driver will be installed**.
 
