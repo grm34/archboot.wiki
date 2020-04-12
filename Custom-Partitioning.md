@@ -7,5 +7,5 @@ Partitioning scheme:
   SWAP_PARTITION........: no mountpoint   (optional in custom)
   HOME_PARTITION........: /mnt/home       (optional in custom)
 ```
-Do not forget, **UEFI boot partition requires fat32 filesystem and EFI type**.
+Warning: **UEFI boot partition requires fat32 filesystem and EFI partition type (ef00)**.
 More information on partitioning is available [here](https://wiki.archlinux.org/index.php/Partitioning).
