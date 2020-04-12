@@ -16,7 +16,9 @@ All installed packages are listed here, no more no less.
   * *`ntp networkmanager wget nmap dhclient git`*
   * *`iw rp-pppoe wpa_supplicant wireless_tools`*
 
-* Bootloader: *`grub os-prober gptfdisk efibootmgr`*
+* Reflector: *`reflector`*
+
+* Bootloader (BIOS only): *`grub os-prober`*
 
 ### Desktop Environment *(the one you like or none)*
 

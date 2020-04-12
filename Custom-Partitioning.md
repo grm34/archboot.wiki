@@ -4,8 +4,8 @@ Partitioning scheme:
 
   SYSTEM_PARTITION......: /mnt            (required)
   BOOT_PARTITION........: /mnt/boot       (required)
-  SWAP_PARTITION........: no mountpoint   (optional)
-  HOME_PARTITION........: /mnt/home       (optional)
+  SWAP_PARTITION........: no mountpoint   (optional in custom)
+  HOME_PARTITION........: /mnt/home       (optional in custom)
 ```
 Do not forget, **UEFI boot partition requires fat32 filesystem and EFI type**.
 More information on partitioning is available [here](https://wiki.archlinux.org/index.php/Partitioning).
