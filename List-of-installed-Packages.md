@@ -10,7 +10,9 @@ All installed packages are listed here, no more no less.
   * *`linux-lts`*
   * *`linux-zen`*
 
-* Microcode *(Intel CPU only)*: *`intel-ucode`*
+* Microcode:
+  * *`intel-ucode`*
+  * *`amd-ucode`*
 
 * Network:
   * *`ntp networkmanager wget nmap dhclient git`*
