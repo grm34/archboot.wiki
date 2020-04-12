@@ -1,4 +1,4 @@
-If your plan is to use custom linux kernel instead of the default one, archboot already support:
+If your plan is to use a custom linux kernel instead of the default one, archboot already support:
 
 * [Linux Default](https://www.archlinux.org/packages/core/x86_64/linux/)
 * [Linux Hardened](https://www.archlinux.org/packages/extra/x86_64/linux-hardened/)
