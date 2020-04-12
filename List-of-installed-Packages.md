@@ -20,7 +20,7 @@ All installed packages are listed here, no more no less.
 
 * Reflector: *`reflector`*
 
-* Bootloader (BIOS only): *`grub os-prober`*
+* Bootloader *(BIOS only)*: *`grub os-prober`*
 
 ### Desktop Environment *(the one you like or none)*
 
