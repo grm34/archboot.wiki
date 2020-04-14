@@ -72,7 +72,7 @@ All installed packages are listed here, no more no less.
 
 * Default Driver: *`xf86-video-vesa`*
 
-🚨 **INTEL** 🚨
+🚨 **Intel** 🚨
 
 * Driver: *`xf86-video-intel`*
 
