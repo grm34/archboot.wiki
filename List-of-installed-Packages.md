@@ -58,15 +58,15 @@ All installed packages are listed here, no more no less.
 
 ### Display Manager *(optional)*
 
-* Gdm = *`gdm`*
+* Gdm: *`gdm`*
 
-* LightDM = *`lightdm`*
+* LightDM: *`lightdm`*
 
-* Sddm = *`sddm`*
+* Sddm: *`sddm`*
 
-* Lxdm = *`lxdm`*
+* Lxdm: *`lxdm`*
 
-* Xdm = *`xdm`*
+* Xdm: *`xdm`*
 
 ### VGA Drivers *(optional)*
 
