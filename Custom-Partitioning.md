@@ -13,4 +13,4 @@ Partitioning scheme:
 
 🚨 **UEFI boot partition requires EFI partition type (ef00) with FAT32 filesystem** 🚨
 
-More information on partitioning is available [here](https://wiki.archlinux.org/index.php/Partitioning).
+More information on partitioning is available [here](https://wiki.archlinux.org/index.php/Partitioning)
