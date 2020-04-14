@@ -1,4 +1,6 @@
-If your plan is to use a custom display manager instead of the default provided by the chosen desktop environment, archboot already support:
+In case of a desktop environment, you can install the display manager of your choice.
+
+archboot already support:
 
 * [Gdm](https://wiki.archlinux.org/index.php/GDM)
 * [LightDM](https://wiki.archlinux.org/index.php/LightDM)

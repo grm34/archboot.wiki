@@ -14,6 +14,8 @@ All installed packages are listed here, no more no less.
   * *`intel-ucode`*
   * *`amd-ucode`*
 
+* AUR Helper: *`yay`*
+
 * Network:
   * *`ntp networkmanager wget nmap dhclient git`*
   * *`iw rp-pppoe wpa_supplicant wireless_tools`*
@@ -22,7 +24,7 @@ All installed packages are listed here, no more no less.
 
 * Bootloader *(BIOS only)*: *`grub os-prober`*
 
-### Desktop Environment *(the one you like or none)*
+### Desktop Environment *(optional)*
 
 * Gnome: *`gnome gnome-extra`*
 
@@ -54,7 +56,7 @@ All installed packages are listed here, no more no less.
 
 * Terminal: *`terminator`*
 
-### Display Manager *(the one you like or none)*
+### Display Manager *(optional)*
 
 * Gdm = *`gdm`*
 
@@ -66,7 +68,7 @@ All installed packages are listed here, no more no less.
 
 * Xdm = *`xdm`*
 
-### VGA Drivers *(if desktop environment only)*
+### VGA Drivers *(optional)*
 
 * Default Driver: *`xf86-video-vesa`*
 
