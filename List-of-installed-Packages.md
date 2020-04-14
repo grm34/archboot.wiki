@@ -46,7 +46,7 @@ All installed packages are listed here, no more no less.
 
 * Lxqt: *`lxqt`*
 
-*____ **Required Packages** ____*
+🚨 **Required Packages** 🚨
 
 * Xorg: *`xorg-server`*
 
@@ -72,7 +72,7 @@ All installed packages are listed here, no more no less.
 
 * Default Driver: *`xf86-video-vesa`*
 
-*____ **INTEL** ____*
+🚨 **INTEL** 🚨
 
 * Driver: *`xf86-video-intel`*
 
@@ -80,7 +80,7 @@ All installed packages are listed here, no more no less.
 
 * Hardware Acceleration: *`vulkan-intel libva-intel-driver libvdpau-va-gl`*
 
-*____ **ATi/AMD** ____*
+🚨 **ATi/AMD** 🚨
 
 * Driver: *`xf86-video-ati xf86-video-amdgpu`*
 
@@ -88,7 +88,7 @@ All installed packages are listed here, no more no less.
 
 * Hardware Acceleration: *`vulkan-radeon libva-mesa-driver mesa-vdpau`*
 
-*____ **Nvidia Open Source** ____*
+🚨 **Nvidia Open Source** 🚨
 
 * Driver: *`xf86-video-nouveau`*
 
@@ -96,9 +96,9 @@ All installed packages are listed here, no more no less.
 
 * Hardware Acceleration: *`libva-vdpau-driver mesa-vdpau`*
 
-*____ **Nvidia Proprietary** ____*
+🚨 **Nvidia Proprietary** 🚨
 
-* Driver (matching kernel):
+* Driver *(matching kernel)*:
   * *`nvidia`*
   * *`nvidia-lts`*
   * *`nvidia-dkms`*
