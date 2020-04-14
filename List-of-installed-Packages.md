@@ -4,7 +4,7 @@ All installed packages are listed here, no more no less.
 
 * Base system: *`base base-devel linux-firmware`*
 
-* Kernel *(the one you like)*:
+* Kernel *(optional)*:
   * *`linux`*
   * *`linux-hardened`*
   * *`linux-lts`*
@@ -14,7 +14,7 @@ All installed packages are listed here, no more no less.
   * *`intel-ucode`*
   * *`amd-ucode`*
 
-* AUR Helper: *`yay`*
+* AUR Helper *(optional)*: *`yay`*
 
 * Network:
   * *`ntp networkmanager wget nmap dhclient git`*
