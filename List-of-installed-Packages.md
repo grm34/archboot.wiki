@@ -10,7 +10,7 @@ All installed packages are listed here, no more no less.
   * *`linux-lts`*
   * *`linux-zen`*
 
-* Microcode:
+* Microcode *(matching CPU)*:
   * *`intel-ucode`*
   * *`amd-ucode`*
 
