@@ -7,8 +7,8 @@ Partitioning scheme:
 
   SYSTEM_PARTITION......: /mnt            (required)
   BOOT_PARTITION........: /mnt/boot       (required)
-  SWAP_PARTITION........: no mountpoint   (optional in custom)
-  HOME_PARTITION........: /mnt/home       (optional in custom)
+  SWAP_PARTITION........: no mountpoint   (optional)
+  HOME_PARTITION........: /mnt/home       (optional)
 ```
 
 🚨 **UEFI boot partition requires EFI partition type (ef00) with FAT32 filesystem** 🚨
