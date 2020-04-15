@@ -68,7 +68,7 @@ All installed packages are listed here, no more no less.
 
 * Xdm: *`xdm`*
 
-### VGA Drivers *(optional)*
+### GPU Drivers *(optional)*
 
 * Default Driver: *`xf86-video-vesa`*
 
