@@ -1,6 +1,6 @@
 If your plan is to install Arch Linux on more than one disk or if you don't want to format an entire drive, you have to select `no` at `Do you wish to install Arch Linux on a dedicated drive?`
 
-This option requires you to create and format partitions before running archboot, only partitions id will be prompted.
+This option requires you to create and format partitions before running archboot, only partitions drive IDwill be prompted.
 
 ```
 Partitioning scheme:
