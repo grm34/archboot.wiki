@@ -8,4 +8,4 @@
 * [Custom Linux Kernel](https://github.com/grm34/archboot/wiki/Custom-Linux-Kernel)
 * [List of installed Packages](https://github.com/grm34/archboot/wiki/List-of-installed-Packages)
 
-If system won't start after reboot, please check the logs and open an issue.
+🚨 **If system won't start after reboot, please check the logs and open an issue** 🚨
