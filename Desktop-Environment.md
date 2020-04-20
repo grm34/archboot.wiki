@@ -19,3 +19,5 @@ If your plan is to install a DE or a WM, archboot already support:
 According to the chosen one and in order to get complete support, additional packages may be required.
 
 More information on desktop environment is available [here](https://wiki.archlinux.org/index.php/Desktop_environment)
+
+More information on window manager is available [here](https://wiki.archlinux.org/index.php/Window_manager)
