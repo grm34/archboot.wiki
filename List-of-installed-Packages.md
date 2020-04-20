@@ -65,8 +65,6 @@ All installed packages are listed here, no more no less.
 
 * NumLock: *`numlockx`*
 
-* Session *(WM only)*:
-
 ### Display Manager *(optional)*
 
 * Gdm: *`gdm`*
