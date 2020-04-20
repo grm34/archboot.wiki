@@ -14,17 +14,17 @@ All installed packages are listed here, no more no less.
   * *`intel-ucode`*
   * *`amd-ucode`*
 
-* AUR Helper *(optional)*: *`yay`*
+* AUR Helper *(optional)*:
+  * *`yay`*
+  * *`trizen`*
 
 * Network:
-  * *`ntp networkmanager wget nmap dhclient git`*
-  * *`iw rp-pppoe wpa_supplicant wireless_tools`*
-
-* Reflector: *`reflector`*
+  * *`networkmanager ntp wget git net-tools`*
+  * *` dhcpcd iw wpa_supplicant wireless_tools`*
 
 * Bootloader *(BIOS only)*: *`grub os-prober`*
 
-### Desktop Environment *(optional)*
+### Desktop Environment / Window Manager *(optional)*
 
 * Gnome: *`gnome gnome-extra`*
 
@@ -46,15 +46,26 @@ All installed packages are listed here, no more no less.
 
 * Lxqt: *`lxqt`*
 
+* Awesome: *`awesome`*
+
+* i3: *`i3-wm xterm`*
+
+* Xmonad: *`xmonad xmonad-contrib`*
+
+* Bspwm: *`bspwm`*
+
+* Herbstluftwm: *`herbstluftwm`*
+
 🚨 **Required Packages** 🚨
 
-* Xorg: *`xorg-server`*
-
-* Fonts: *`xorg-fonts-type1 ttf-dejavu font-bh-ttf font-bitstream-speedo gsfonts sdl_ttf ttf-bitstream-vera ttf-liberation ttf-freefont ttf-arphic-uming ttf-baekmuk`*
+* Xorg:
+  * *`xorg-server`*
+  * *`xorg-xinit`* *(WM only)*
+  * *`xinit-xsession`* *(WM only)*
 
 * NumLock: *`numlockx`*
 
-* Terminal: *`terminator`*
+* Session *(WM only)*:
 
 ### Display Manager *(optional)*
 
