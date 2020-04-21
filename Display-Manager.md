@@ -14,6 +14,6 @@ GDM........: Gnome / Budgie / Cinnamon / Mate
 LIGHTDM....: Deepin / Enlightenment
 SDDM.......: KDE / Lxqt
 LXDM.......: Xfce4 / Lxde / Lxqt
-XDM........: Awesome / i3 / Xmonad / Bspwm / Herbstluftwm
+XDM........: Awesome / i3 / Xmonad
 ```
 More information on display manager is available [here](https://wiki.archlinux.org/index.php/Display_manager)

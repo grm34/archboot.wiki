@@ -48,20 +48,15 @@ All installed packages are listed here, no more no less.
 
 * Awesome: *`awesome`*
 
-* i3: *`i3-wm xterm`*
-
 * Xmonad: *`xmonad xmonad-contrib`*
 
-* Bspwm: *`bspwm`*
-
-* Herbstluftwm: *`herbstluftwm`*
+* i3: *`i3-wm xterm`*
 
 🚨 **Required Packages** 🚨
 
 * Xorg:
   * *`xorg-server`*
   * *`xorg-xinit`* *(WM only)*
-  * *`xinit-xsession`* *(WM only)*
 
 * NumLock: *`numlockx`*
 
