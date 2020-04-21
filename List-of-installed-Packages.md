@@ -40,25 +40,27 @@ All installed packages are listed here, no more no less.
 
 * Budgie: *`budgie-desktop`*
 
-* Enlightenment: *`enlightenment`*
+* Enlightenment: *`enlightenment terminology`*
 
 * Mate: *`mate mate-extra`*
 
-* Lxqt: *`lxqt`*
+* Lxqt: *`lxqt breeze-icons`*
 
 * Awesome: *`awesome`*
 
 * Xmonad: *`xmonad xmonad-contrib`*
 
-* i3: *`i3-wm xterm`*
+* i3: *`i3`*
 
 🚨 **Required Packages** 🚨
 
-* Xorg:
+* Xorg *(xinit WM only)*:
   * *`xorg-server`*
-  * *`xorg-xinit`* *(WM only)*
+  * *`xorg-xinit`*
 
 * NumLock: *`numlockx`*
+
+* WM Dependencies *(WM only)*: *`"dmenu xterm"`*
 
 ### Display Manager *(optional)*
 
