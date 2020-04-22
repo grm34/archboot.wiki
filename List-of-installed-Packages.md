@@ -66,13 +66,20 @@ All installed packages are listed here, no more no less.
 
 * Gdm: *`gdm`*
 
-* LightDM: *`lightdm`*
-
 * Sddm: *`sddm`*
 
 * Lxdm: *`lxdm`*
 
-* Xdm: *`xdm`*
+* Xdm: *`xorg-xdm xdm-archlinux`*
+
+* LightDM: *`lightdm`*
+
+  * Greeter *(optional)*
+  * gtk: *`lightdm-gtk-greeter`*
+  * deepin: *`deepin-session-ui`*
+  * pantheon: *`lightdm-pantheon-greeter`*
+  * webkit: *`lightdm-webkit2-greeter`*
+  * litarvan: *`lightdm-webkit-theme-litarvan`*
 
 ### GPU Drivers *(optional)*
 
