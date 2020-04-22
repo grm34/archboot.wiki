@@ -16,6 +16,7 @@ All installed packages are listed here, no more no less.
 
 * AUR Helper *(optional)*:
   * *`yay`*
+  * *`pamac-aur`*
   * *`trizen`*
 
 * Network:
