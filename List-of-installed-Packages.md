@@ -54,7 +54,7 @@ All installed packages are listed here, no more no less.
 
 🚨 **Required Packages** 🚨
 
-* Xorg *(xinit WM only)*:
+* Xorg *(WM only for xinit)*:
   * *`xorg-server`*
   * *`xorg-xinit`*
 
