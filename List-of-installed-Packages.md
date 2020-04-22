@@ -76,7 +76,6 @@ All installed packages are listed here, no more no less.
 
   * Greeter *(optional)*
   * gtk: *`lightdm-gtk-greeter`*
-  * deepin: *`deepin-session-ui`*
   * pantheon: *`lightdm-pantheon-greeter`*
   * webkit: *`lightdm-webkit2-greeter`*
   * litarvan: *`lightdm-webkit-theme-litarvan`*
