@@ -12,7 +12,7 @@ Default Display Manager:
 
 GDM........: Gnome / Budgie / Cinnamon / Mate
 LIGHTDM....: Deepin / Enlightenment
-SDDM.......: KDE / Lxqt
+SDDM.......: KDE
 LXDM.......: Xfce4 / Lxde / Lxqt
 XDM........: Awesome / i3 / Xmonad
 ```
