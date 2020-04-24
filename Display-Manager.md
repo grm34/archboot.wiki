@@ -1,6 +1,6 @@
 In case of a desktop environment, you can install the display manager of your choice.
 
-archboot already support:
+##### archboot already support:
 
 * [Gdm](https://wiki.archlinux.org/index.php/GDM)
 * [LightDM](https://wiki.archlinux.org/index.php/LightDM)
