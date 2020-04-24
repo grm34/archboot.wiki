@@ -2,7 +2,9 @@ All installed packages are listed here, no more no less.
 
 ### Arch Linux
 
-* Base system: *`base base-devel linux-firmware`*
+* Base system: *`base linux-firmware sudo`*
+
+* Base devel *(optional)*: *`base-devel`*
 
 * Kernel *(optional)*:
   * *`linux`*
@@ -20,32 +22,46 @@ All installed packages are listed here, no more no less.
   * *`trizen`*
 
 * Network:
-  * *`networkmanager ntp wget git net-tools`*
+  * *`networkmanager wget git net-tools`*
   * *` dhcpcd iw wpa_supplicant wireless_tools`*
+
+* Ntp *(optional)*: *`ntp`*
 
 * Bootloader *(BIOS only)*: *`grub os-prober`*
 
 ### Desktop Environment / Window Manager *(optional)*
 
-* Gnome: *`gnome gnome-extra`*
+* Gnome: *`gnome`*
 
-* Kde: *`plasma kde-applications`*
+* Gnome extras *(optional)*: *`gnome-extra`*
 
-* Lxde: *`lxde`*
+* Kde: *`plasma konsole`*
 
-* Xfce: *`xfce4 xfce4-goodies`*
+* kde extras *(optional)*: *`kde-applications`*
 
-* Deepin: *`deepin deepin-extra`*
+* Mate: *`mate mate-terminal`*
 
-* Cinnamon: *`cinnamon`*
+* Mate extras *(optional)*: *`mate-extra`*
 
-* Budgie: *`budgie-desktop`*
+* Xfce: *`xfce4`*
+
+* Xfce extras *(optional)*: *`xfce4-goodies`*
+
+* Deepin: *`deepin deepin-terminal`*
+
+* Deepin extras *(optional)*: *`deepin-extra`*
+
+* Lxqt: *`lxqt`*
+
+* lxqt extras *(optional)*: *`breeze-icons`*
+
+* Cinnamon: *`cinnamon gnome-terminal`*
+
+* Budgie: *`budgie-desktop gnome-terminal`*
 
 * Enlightenment: *`enlightenment terminology`*
 
-* Mate: *`mate mate-extra`*
-
-* Lxqt: *`lxqt breeze-icons`*
+* Lxde: *`lxde`*
 
 * Awesome: *`awesome`*
 
