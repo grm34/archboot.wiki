@@ -10,10 +10,10 @@ archboot already support:
 ```
 Default Display Manager:
 
-GDM........: Gnome / Budgie / Cinnamon / Mate
-LIGHTDM....: Deepin / Enlightenment
+GDM........: Gnome
 SDDM.......: KDE
-LXDM.......: Xfce4 / Lxde / Lxqt
+LIGHTDM....: Deepin / Budgie / Cinnamon / Mate
+LXDM.......: Xfce4 / Lxde / Lxqt / Enlightenment
 XDM........: Awesome / i3 / Xmonad
 ```
 More information on display manager is available [here](https://wiki.archlinux.org/index.php/Display_manager)
