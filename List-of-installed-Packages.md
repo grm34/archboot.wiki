@@ -25,9 +25,9 @@ All installed packages are listed here, no more no less.
 
 * Bootloader *(BIOS only)*: *`grub os-prober`*
 
-* Sudo: *`sudo`*
+* Sudo (grant user): *`sudo`*
 
-* Ntp *(optional)*: *`ntp`*
+* Network time *(optional)*: *`ntp`*
 
 * Network:
   * *`networkmanager wget git net-tools`*
