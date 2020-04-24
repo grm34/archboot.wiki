@@ -2,11 +2,9 @@ All installed packages are listed here, no more no less.
 
 ### Arch Linux
 
-* Base system: *`base linux-firmware`*
+* Base system: *`base`*
 
-* Sudo: *`sudo`*
-
-* Base devel *(optional)*: *`base-devel`*
+* Firmware: *`linux-firmware`*
 
 * Kernel *(optional)*:
   * *`linux`*
@@ -18,18 +16,22 @@ All installed packages are listed here, no more no less.
   * *`intel-ucode`*
   * *`amd-ucode`*
 
+* Base devel *(AUR only)*: *`base-devel`*
+
 * AUR Helper *(optional)*:
   * *`yay`*
   * *`pamac-aur`*
   * *`trizen`*
 
-* Network:
-  * *`networkmanager wget git net-tools`*
-  * *` dhcpcd iw wpa_supplicant wireless_tools`*
+* Bootloader *(BIOS only)*: *`grub os-prober`*
+
+* Sudo: *`sudo`*
 
 * Ntp *(optional)*: *`ntp`*
 
-* Bootloader *(BIOS only)*: *`grub os-prober`*
+* Network:
+  * *`networkmanager wget git net-tools`*
+  * *` dhcpcd iw wpa_supplicant wireless_tools`*
 
 ### Desktop Environment / Window Manager *(optional)*
 
