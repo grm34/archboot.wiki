@@ -2,7 +2,9 @@ All installed packages are listed here, no more no less.
 
 ### Arch Linux
 
-* Base system: *`base linux-firmware sudo`*
+* Base system: *`base linux-firmware`*
+
+* Sudo: *`sudo`*
 
 * Base devel *(optional)*: *`base-devel`*
 
@@ -39,7 +41,7 @@ All installed packages are listed here, no more no less.
 
 * Xfce: *`xfce4` optional: `xfce4-goodies`*
 
-* Deepin: *`deepin deepin-terminal` (optional): `deepin-extra`*
+* Deepin: *`deepin deepin-terminal` optional: `deepin-extra`*
 
 * Lxqt: *`lxqt` optional: `breeze-icons`*
 
@@ -51,11 +53,11 @@ All installed packages are listed here, no more no less.
 
 * Lxde: *`lxde`*
 
-* Awesome WM: *`awesome`*
+* Awesome: *`awesome`*
 
-* Xmonad WM: *`xmonad xmonad-contrib`*
+* Xmonad: *`xmonad xmonad-contrib`*
 
-* i3 WM: *`i3`*
+* i3: *`i3`*
 
 🚨 **Required Packages** 🚨
 
