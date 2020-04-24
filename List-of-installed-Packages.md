@@ -85,7 +85,6 @@ All installed packages are listed here, no more no less.
 
   * Greeter *(optional)*
   * gtk: *`lightdm-gtk-greeter`*
-  * pantheon: *`lightdm-pantheon-greeter`*
   * webkit: *`lightdm-webkit2-greeter`*
   * litarvan: *`lightdm-webkit-theme-litarvan`*
 
