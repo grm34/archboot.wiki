@@ -31,29 +31,17 @@ All installed packages are listed here, no more no less.
 
 ### Desktop Environment / Window Manager *(optional)*
 
-* Gnome: *`gnome`*
+* Gnome: *`gnome` optional: `gnome-extra`*
 
-* Gnome extras *(optional)*: *`gnome-extra`*
+* Kde: *`plasma konsole` optional: `kde-applications`*
 
-* Kde: *`plasma konsole`*
+* Mate: *`mate mate-terminal` optional: `mate-extra`*
 
-* kde extras *(optional)*: *`kde-applications`*
+* Xfce: *`xfce4` optional: `xfce4-goodies`*
 
-* Mate: *`mate mate-terminal`*
+* Deepin: *`deepin deepin-terminal` (optional): `deepin-extra`*
 
-* Mate extras *(optional)*: *`mate-extra`*
-
-* Xfce: *`xfce4`*
-
-* Xfce extras *(optional)*: *`xfce4-goodies`*
-
-* Deepin: *`deepin deepin-terminal`*
-
-* Deepin extras *(optional)*: *`deepin-extra`*
-
-* Lxqt: *`lxqt`*
-
-* lxqt extras *(optional)*: *`breeze-icons`*
+* Lxqt: *`lxqt` optional: `breeze-icons`*
 
 * Cinnamon: *`cinnamon gnome-terminal`*
 
@@ -63,11 +51,11 @@ All installed packages are listed here, no more no less.
 
 * Lxde: *`lxde`*
 
-* Awesome: *`awesome`*
+* Awesome WM: *`awesome`*
 
-* Xmonad: *`xmonad xmonad-contrib`*
+* Xmonad WM: *`xmonad xmonad-contrib`*
 
-* i3: *`i3`*
+* i3 WM: *`i3`*
 
 🚨 **Required Packages** 🚨
 
