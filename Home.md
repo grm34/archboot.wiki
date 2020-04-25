@@ -1,4 +1,4 @@
-# Welcome in the archboot wiki!
+# Welcome in the archboot wiki
 
 * [Desktop Environment](https://github.com/grm34/archboot/wiki/Desktop-Environment)
 * [Display Manager](https://github.com/grm34/archboot/wiki/Display-Manager)

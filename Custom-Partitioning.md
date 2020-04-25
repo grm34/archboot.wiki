@@ -2,7 +2,7 @@ If your plan is to install Arch Linux on more than one disk or if you don't want
 
 This option requires you to create and format partitions before running archboot, only partitions drive ID will be prompted.
 
-```
+```bash
 Partitioning scheme:
 
   SYSTEM_PARTITION......: /mnt            (required)

@@ -31,7 +31,7 @@ All installed packages are listed here, no more no less.
 
 * Network:
   * *`networkmanager wget git net-tools`*
-  * *` dhcpcd iw wpa_supplicant wireless_tools`*
+  * *`dhcpcd iw wpa_supplicant wireless_tools`*
 
 ### Desktop Environment / Window Manager *(optional)*
 

@@ -1,4 +1,4 @@
-```
+```bash
 aa_DJ
 af_ZA
 an_ES
