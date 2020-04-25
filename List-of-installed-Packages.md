@@ -23,11 +23,13 @@ All installed packages are listed here, no more no less.
   * *`pamac-aur`*
   * *`trizen`*
 
-* Bootloader *(BIOS only)*: *`grub os-prober`*
+* Bootloader *(BIOS only)*: *`grub` optional: `os-prober`*
 
 * Sudo (grant user): *`sudo`*
 
 * Network time *(optional)*: *`ntp`*
+
+* NTFS support *(optional)*: *`ntfs-3g`*
 
 * Network:
   * *`networkmanager wget git net-tools`*
