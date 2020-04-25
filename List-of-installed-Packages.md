@@ -4,7 +4,7 @@ All installed packages are listed here, no more no less.
 
 * Base system: *`base`*
 
-* Firmware: *`linux-firmware`*
+* Firmware *(optional)*: *`linux-firmware`*
 
 * Kernel *(optional)*:
   * *`linux`*
