@@ -27,8 +27,6 @@ All installed packages are listed here, no more no less.
 
 * Sudo (grant user): *`sudo`*
 
-* Network time *(optional)*: *`ntp`*
-
 * NTFS support *(optional)*: *`ntfs-3g`*
 
 * Network:
