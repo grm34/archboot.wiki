@@ -97,25 +97,25 @@ All installed packages are listed here, no more no less.
 
 * Driver: *`xf86-video-intel`*
 
-* OpenGL: *`mesa`*
+* OpenGL *(optional)*: *`mesa`*
 
-* Hardware Acceleration: *`vulkan-intel libva-intel-driver libvdpau-va-gl`*
+* Hardware Acceleration *(optional)*: *`vulkan-intel libva-intel-driver libvdpau-va-gl`*
 
 🚨 **ATi/AMD** 🚨
 
 * Driver: *`xf86-video-ati xf86-video-amdgpu`*
 
-* OpenGL: *`mesa`*
+* OpenGL *(optional)*: *`mesa`*
 
-* Hardware Acceleration: *`vulkan-radeon libva-mesa-driver mesa-vdpau`*
+* Hardware Acceleration *(optional)*: *`vulkan-radeon libva-mesa-driver mesa-vdpau`*
 
 🚨 **Nvidia Open Source** 🚨
 
 * Driver: *`xf86-video-nouveau`*
 
-* OpenGL: *`mesa`*
+* OpenGL *(optional)*: *`mesa`*
 
-* Hardware Acceleration: *`libva-vdpau-driver mesa-vdpau`*
+* Hardware Acceleration *(optional)*: *`libva-vdpau-driver mesa-vdpau`*
 
 🚨 **Nvidia Proprietary** 🚨
 
@@ -126,6 +126,6 @@ All installed packages are listed here, no more no less.
 
 * Control panel: *`nvidia-settings`*
 
-* OpenGL: *`nvidia-utils`*
+* OpenGL *(optional)*: *`nvidia-utils`*
 
-* Hardware Acceleration: *`libva-vdpau-driver`*
+* Hardware Acceleration *(optional)*: *`libva-vdpau-driver`*
