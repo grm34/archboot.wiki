@@ -25,7 +25,7 @@ All installed packages are listed here, no more no less.
 
 * Bootloader *(BIOS only)*: *`grub` optional: `os-prober`*
 
-* Sudo (grant user): *`sudo`*
+* Sudo *(grant user)*: *`sudo`*
 
 * NTFS support *(optional)*: *`ntfs-3g`*
 
