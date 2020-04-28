@@ -16,6 +16,6 @@ LXDM.......: Xfce4 / Lxde / Lxqt / Enlightenment
 XDM........: Awesome / i3 / Xmonad
 ```
 
-🚨 **Do not forget to select your desktop on the login page at the first boot** 🚨
+🚨 **Do not forget to select your desktop on the login screen at the first boot** 🚨
 
 More information on display manager is available [here](https://wiki.archlinux.org/index.php/Display_manager)
