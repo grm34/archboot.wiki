@@ -5,5 +5,5 @@
 * [Custom Partitioning](https://github.com/grm34/archboot/wiki/Custom-Partitioning)
 * [Custom Linux Kernel](https://github.com/grm34/archboot/wiki/Custom-Linux-Kernel)
 * [List of installed Packages](https://github.com/grm34/archboot/wiki/List-of-installed-Packages)
-* [Contributing](https://github.com/grm34/archboot/blob/dev/.github/CONTRIBUTING.md)
-* [Pull Request](https://github.com/grm34/archboot/blob/master/docs/PULL_REQUEST_TEMPLATE.md)
+* [Contributing guidelines](https://github.com/grm34/archboot/blob/dev/.github/CONTRIBUTING.md)
+* [Pull Request template](https://github.com/grm34/archboot/blob/master/docs/PULL_REQUEST_TEMPLATE.md)
