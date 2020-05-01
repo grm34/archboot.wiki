@@ -1,5 +1,4 @@
 ```bash
-en_US
 aa_DJ
 aa_ER
 aa_ET
@@ -301,5 +300,4 @@ zh_HK
 zh_SG
 zh_TW
 zu_ZA
-
 ```
