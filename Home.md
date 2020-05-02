@@ -1,4 +1,4 @@
-## Welcome in the archboot wiki
+## Welcome in the archboot wiki 📝
 
 ### Usage
 
