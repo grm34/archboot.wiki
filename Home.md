@@ -1,11 +1,21 @@
 ## Welcome in the archboot wiki
 
-* [Desktop Environment](https://github.com/grm34/archboot/wiki/Desktop-Environment)
-* [Display Manager](https://github.com/grm34/archboot/wiki/Display-Manager)
-* [Language code](https://github.com/grm34/archboot/wiki/Language-code)
-* [Timezone code](https://github.com/grm34/archboot/wiki/Timezone-code)
-* [Custom Partitioning](https://github.com/grm34/archboot/wiki/Custom-Partitioning)
-* [Custom Linux Kernel](https://github.com/grm34/archboot/wiki/Custom-Linux-Kernel)
-* [List of installed Packages](https://github.com/grm34/archboot/wiki/List-of-installed-Packages)
-* [Contributing guidelines](https://github.com/grm34/archboot/blob/master/.github/CONTRIBUTING.md)
-* [Pull Request template](https://github.com/grm34/archboot/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
+### Usage
+
+**1.** Reboot computer, open Boot Selection Menu and boot on the USB device
+
+**2.** Select `Boot Arch Linux (x86_64)` on the install menu of Arch Linux
+
+> *Use* `loadkeys` *to set keyboard layout if needed. E.q., for* `azerty` *run `loqdkeys fr`*
+
+**3.** Download and run Arch Linux Installer:
+
+* *`wget tiny.cc/archboot`*
+* *`sh archboot`*
+
+* Options:
+  * To run it in your language append *`--lang`* or *`-l <language>`*
+  * To list available languages or to view help run *`sh archboot --help`*
+  * To run `loadkeys` on start append *`--keyboard`* or *`-k <language code>`*
+  * E.q., *`sh archboot --lang french --keyboard fr`*
+  * ⚠️ `--lang` sets only installer language *(all [languages](https://github.com/grm34/archboot/wiki/Language-code) are supported for Arch Linux)*.
