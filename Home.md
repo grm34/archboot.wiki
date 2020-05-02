@@ -1,6 +1,6 @@
 ## Welcome in the archboot wiki 📝
 
-### Usage
+### Usage 🚨
 
 **1.** Reboot computer, open Boot Selection Menu and boot on the USB device
 
@@ -21,7 +21,7 @@
   * E.q., *`sh archboot --lang french --keyboard fr`*
   * ⚠️ `--lang` sets only installer language *(all [languages](https://github.com/grm34/archboot/wiki/Language-code) are supported for Arch Linux)*.
 
-### Logs
+### Logs 🔎
 
 Take a look in `/var/log/archboot` folder for installation logfiles.
 
