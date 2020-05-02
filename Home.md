@@ -19,3 +19,16 @@
   * To run `loadkeys` on start append *`--keyboard`* or *`-k <language code>`*
   * E.q., *`sh archboot --lang french --keyboard fr`*
   * ⚠️ `--lang` sets only installer language *(all [languages](https://github.com/grm34/archboot/wiki/Language-code) are supported for Arch Linux)*.
+
+## Logs
+
+Take a look in `/var/log/archboot` folder for installation logfiles.
+
+* E.q., *`cat /var/log/archboot/archboot*.log`*
+
+## Official Documentation
+
+* [Arch Linux Installation Guide](https://wiki.archlinux.org/index.php/Installation_guide)
+* [USB Flash Installation Media](https://wiki.archlinux.org/index.php/USB_flash_installation_media)
+* [Arch Linux Applications](https://wiki.archlinux.org/index.php/List_of_applications)
+
