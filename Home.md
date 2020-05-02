@@ -17,8 +17,8 @@
 
   * To run it in your language append *`--lang`* or *`-l <language>`*
   * To list available languages or to view help run *`sh archboot --help`*
-  * To run `loadkeys` on start append *`--keyboard`* or *`-k <language code>`*
-  * E.q., *`sh archboot --lang french --keyboard fr`*
+  * To run `loadkeys` on start append *`--keyboard`* or *`-k <keyboard layout>`*
+  * E.q., *`sh archboot --lang french --keyboard atari-us`*
   * ⚠️ `--lang` sets only installer language *(all [languages](https://github.com/grm34/archboot/wiki/Language-code) are supported for Arch Linux)*.
 
 ### Logs
