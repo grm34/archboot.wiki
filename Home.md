@@ -11,12 +11,13 @@
     * `wget tiny.cc/archboot`
     * `sh archboot`
 
-    | option | argument | available arguments | description |
-    |:--------------:|:---------------:|:------------------------------------------:|:-------------------------------------------:|
-    | -l, --lang | language | english french german | set installer language |
-    | -k, --keyboard | keyboard layout | country code language code keyboard layout | set keyboard layout (run loadkeys on start) |
-    | -h, --help | null | null | display help and usage |
-    |⚠️ `--lang` sets only installer language *(archboot supports all [languages](https://github.com/grm34/archboot/wiki/Language-code) available in Arch Linux )*.|
+| option | argument | description | example |
+|:--------------:|:---------------:|:----------------------:|:---------------------:|
+| -l, --lang | language | set installer language | sh archboot -l french |
+| -k, --keyboard | keyboard layout | run loadkeys on start | sh archboot -k azerty |
+| -h, --help |  | show help and usage | sh archboot --help |
+
+⚠️ `--lang` sets only installer language *(archboot supports all [languages](https://github.com/grm34/archboot/wiki/Language-code) available in Arch Linux )*.
 
 ### Logs
 
