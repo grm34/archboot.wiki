@@ -1,8 +1,8 @@
 A desktop environment (**[DE](https://wiki.archlinux.org/index.php/Desktop_environment)**) is an implementation of the desktop metaphor made of a bundle of programs, which share a common graphical user interface (GUI).
 
-A window manager (**[WM](https://wiki.archlinux.org/index.php/Window_manager)**) is system software that controls the placement and appearance of windows within a windowing system in a graphical user interface (GUI). It can be part of a desktop environment (DE) or be used standalone.
+A window manager (**[WM](https://wiki.archlinux.org/index.php/Window_manager)**) is system software that controls the placement and appearance of windows within a windowing system in a graphical user interface (GUI).
 
-> archboot already supports
+> *archboot already supports*
 
 * [Gnome](https://wiki.archlinux.org/index.php/GNOME)
 * [KDE](https://wiki.archlinux.org/index.php/KDE)
