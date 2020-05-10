@@ -6,10 +6,9 @@
 
 2. Select `Boot Arch Linux (x86_64)` on the install menu of Arch Linux
 
-3. Download and run Arch Linux Installer
+3. Download Arch Linux installer `wget tiny.cc/archboot`
 
-    * `wget tiny.cc/archboot`
-    * `sh archboot`
+4. Run Arch Linux installer `sh archboot`
 
 | option | argument | description | example |
 |:--------------:|:---------------:|:----------------------:|:---------------------:|
