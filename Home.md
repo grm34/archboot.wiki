@@ -2,27 +2,29 @@
 
 ### Usage
 
-**1.** Reboot computer, open Boot Selection Menu and boot on the USB device
+1. Reboot computer, open Boot Selection Menu and boot on the USB device
 
-**2.** Select **`Boot Arch Linux (x86_64)`** on the install menu of Arch Linux
+2. Select `Boot Arch Linux (x86_64)` on the install menu of Arch Linux
 
-> *Use* **`loadkeys`** *to set keyboard layout if needed. E.q., for* **`azerty`** *run **`loqdkeys fr`***
+3. Download and run Arch Linux Installer
 
-**3.** Download and run Arch Linux Installer:
+    > *Use* `loadkeys` *to set keyboard layout if needed. E.q., for* `azerty` *run `loqdkeys fr`*
 
-* **`wget tiny.cc/archboot`**
-* **`sh archboot`**
+    step|command
+    :-------|-------:
+    1|`wget tiny.cc/archboot`
+    2|`sh archboot`
 
-* Options:
+    Options:
 
-  * To run it in your language append **`--lang`** or **`-l <language>`**
-  * To list available languages or to view help run **`sh archboot --help`**
-  * To run **`loadkeys`** on start append **`--keyboard`** or **`-k <keyboard layout>`**
-  * E.q., **`sh archboot --lang french --keyboard atari-us`**
-  * ⚠️ **`--lang`** sets only installer language *(archboot supports all **[languages](https://github.com/grm34/archboot/wiki/Language-code)** available in Arch Linux )*.
+      * To run it in your language append `--lang` or `-l <language>`
+      * To list available languages or to view help run `sh archboot --help`
+      * To run `loadkeys` on start append `--keyboard` or `-k <keyboard layout>`
+      * E.q., `sh archboot --lang french --keyboard atari-us`
+      * ⚠️ `--lang` sets only installer language *(archboot supports all [languages](https://github.com/grm34/archboot/wiki/Language-code) available in Arch Linux )*.
 
 ### Logs
 
-Take a look in **`/var/log/archboot`** folder for installation logfiles.
+Take a look in `/var/log/archboot` folder for installation logfiles.
 
-* E.q., **`cat /var/log/archboot/archboot*.log`**
+* E.q., `cat /var/log/archboot/archboot*.log`

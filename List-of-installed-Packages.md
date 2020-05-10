@@ -61,7 +61,7 @@
 
 * i3: *`i3`*
 
-🚨 **Required Packages** 🚨
+🚨 **Required Packages**
 
 * Xorg *(WM only for xinit)*:
   * *`xorg-server`*
@@ -93,7 +93,7 @@
 
 * Default Driver: *`xf86-video-vesa`*
 
-🚨 **Intel** 🚨
+🚨 **Intel**
 
 * Driver: *`xf86-video-intel`*
 
@@ -101,7 +101,7 @@
 
 * Hardware Acceleration *(optional)*: *`libva-intel-driver intel-media-driver`*
 
-🚨 **ATi/AMD** 🚨
+🚨 **ATi/AMD**
 
 * Driver: *`xf86-video-ati xf86-video-amdgpu`*
 
@@ -109,7 +109,7 @@
 
 * Hardware Acceleration *(optional)*: *`mesa-vdpau libva-mesa-driver`*
 
-🚨 **Nvidia Open Source** 🚨
+🚨 **Nvidia Open Source**
 
 * Driver: *`xf86-video-nouveau`*
 
@@ -117,7 +117,7 @@
 
 * Hardware Acceleration *(optional)*: *`mesa-vdpau libva-vdpau-driver`*
 
-🚨 **Nvidia Proprietary** 🚨
+🚨 **Nvidia Proprietary**
 
 * Driver *(matching kernel)*:
   * *`nvidia`*
