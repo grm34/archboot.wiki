@@ -1,6 +1,4 @@
-The [Linux kernel](https://wiki.archlinux.org/index.php/Kernel) is an open-source monolithic Unix-like computer operating system kernel
-
-Arch Linux is based on the Linux kernel. There are various alternative Linux kernels available for Arch Linux in addition to the latest stable kernel.
+The [Linux kernel](https://wiki.archlinux.org/index.php/Kernel) is an open-source monolithic Unix-like computer operating system kernel. Arch Linux is based on the Linux kernel. There are various alternative Linux kernels available for Arch Linux in addition to the latest stable kernel.
 
 > archboot already supports
 
