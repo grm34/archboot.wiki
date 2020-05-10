@@ -1,4 +1,4 @@
-### All installed packages are listed here, no more no less.
+### All installed packages are listed here, no more no less
 
 ### Arch Linux
 
