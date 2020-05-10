@@ -8,20 +8,15 @@
 
 3. Download and run Arch Linux Installer
 
-    > *Use* `loadkeys` *to set keyboard layout if needed. E.q., for* `azerty` *run `loqdkeys fr`*
+    * `wget tiny.cc/archboot`
+    * `sh archboot`
 
-    step|command
-    :-------|-------:
-    1|`wget tiny.cc/archboot`
-    2|`sh archboot`
-
-    Options:
-
-      * To run it in your language append `--lang` or `-l <language>`
-      * To list available languages or to view help run `sh archboot --help`
-      * To run `loadkeys` on start append `--keyboard` or `-k <keyboard layout>`
-      * E.q., `sh archboot --lang french --keyboard atari-us`
-      * ⚠️ `--lang` sets only installer language *(archboot supports all [languages](https://github.com/grm34/archboot/wiki/Language-code) available in Arch Linux )*.
+    | option | argument | available arguments | description |
+    |:--------------:|:---------------:|:------------------------------------------:|:-------------------------------------------:|
+    | -l, --lang | language | english french german | set installer language |
+    | -k, --keyboard | keyboard layout | country code language code keyboard layout | set keyboard layout (run loadkeys on start) |
+    | -h, --help | null | null | display help and usage |
+    |⚠️ `--lang` sets only installer language *(archboot supports all [languages](https://github.com/grm34/archboot/wiki/Language-code) available in Arch Linux )*.|
 
 ### Logs
 
