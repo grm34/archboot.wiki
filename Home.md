@@ -2,15 +2,15 @@
 
 ### Usage
 
-1. Reboot computer, open Boot Selection Menu and boot on the USB device
+**1.** Reboot computer, open Boot Selection Menu and boot on the USB device
 
-2. Select `Boot Arch Linux (x86_64)` on the install menu of Arch Linux
+**2.** Select `Boot Arch Linux (x86_64)` on the install menu of Arch Linux
 
-3. Download Arch Linux installer *`wget tiny.cc/archboot`*
+**3.** Download Arch Linux installer *`wget tiny.cc/archboot`*
 
     > *Use `loadkeys` to set keyboard layout if needed. E.q., for `azerty` run `loqdkeys fr`*
 
-4. Run Arch Linux installer *`sh archboot`*
+**4.** Run Arch Linux installer *`sh archboot`*
 
 | option | argument | description | example |
 |:--------------:|:---------------:|:----------------------:|:---------------------:|
