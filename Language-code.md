@@ -1,5 +1,3 @@
-## Localization
-
 To set the system locale, archboot write the `LANG` variable to `/etc/locale.conf`, where `en_US.UTF-8` belongs to the first column of an uncommented entry in `/etc/locale.gen`.
 
 > archboot supports all [languages](https://wiki.archlinux.org/index.php/Locale) available in Arch Linux
