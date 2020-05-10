@@ -11,6 +11,6 @@ Partitioning scheme:
   HOME_PARTITION........: /mnt/home       (optional)
 ```
 
-* 🚨 **UEFI boot partition requires EFI partition type (ef00) with FAT32 filesystem** 🚨
-* 🚨 **LVM partition requires Volume Group Name (VG): `lvm`** 🚨
-* 🚨 **LUKS encryption requires Physical Group Name (PV): `cryptlvm`** 🚨
+* 🚨 **UEFI boot partition requires EFI partition type (ef00) with FAT32 filesystem**
+* 🚨 **LVM partition requires Volume Group Name (VG): `lvm`**
+* 🚨 **LUKS encryption requires Physical Group Name (PV): `cryptlvm`**

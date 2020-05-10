@@ -2,8 +2,6 @@ A desktop environment ([DE](https://wiki.archlinux.org/index.php/Desktop_environ
 
 A window manager ([WM](https://wiki.archlinux.org/index.php/Window_manager)) is system software that controls the placement and appearance of windows within a windowing system in a graphical user interface (GUI). It can be part of a desktop environment (DE) or be used standalone.
 
-`According to the chosen one and in order to get complete support, additional packages may be required`
-
 > archboot already supports
 
 * [Gnome](https://wiki.archlinux.org/index.php/GNOME)
@@ -19,3 +17,5 @@ A window manager ([WM](https://wiki.archlinux.org/index.php/Window_manager)) is 
 * [awesome](https://wiki.archlinux.org/index.php/Awesome)
 * [xmonad](https://wiki.archlinux.org/index.php/Xmonad)
 * [i3](https://wiki.archlinux.org/index.php/I3)
+
+* 🚨 **According to the chosen one and in order to get complete support, additional packages may be required**
