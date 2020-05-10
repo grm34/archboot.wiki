@@ -18,4 +18,4 @@ A window manager (**[WM](https://wiki.archlinux.org/index.php/Window_manager)**)
 * **[xmonad](https://wiki.archlinux.org/index.php/Xmonad)**
 * **[i3](https://wiki.archlinux.org/index.php/I3)**
 
-* 🚨 According to the chosen one and in order to get complete support, additional packages may be required !
+* 🚨 *According to the chosen one and in order to get complete support, additional packages may be required !*

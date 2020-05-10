@@ -16,4 +16,4 @@ LXDM.......: Xfce4 / Lxde / Lxqt / Enlightenment
 XDM........: Awesome / i3 / Xmonad
 ```
 
-* 🚨 Do not forget to select your desktop on the login screen at the first boot !
+* 🚨 *Do not forget to select your desktop on the login screen at the first boot !*
