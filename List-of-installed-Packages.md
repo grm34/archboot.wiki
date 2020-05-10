@@ -2,130 +2,130 @@
 
 ### Arch Linux
 
-* Base system: *`base`*
+* Base system: `base`
 
-* Firmware *(optional)*: *`linux-firmware`*
+* Firmware *(optional)*: `linux-firmware`
 
 * Kernel *(optional)*:
-  * *`linux`*
-  * *`linux-hardened`*
-  * *`linux-lts`*
-  * *`linux-zen`*
+  * `linux`
+  * `linux-hardened`
+  * `linux-lts`
+  * `linux-zen`
 
 * Microcode *(matching CPU)*:
-  * *`intel-ucode`*
-  * *`amd-ucode`*
+  * `intel-ucode`
+  * `amd-ucode`
 
-* Base devel *(AUR only)*: *`base-devel`*
+* Base devel *(AUR only)*: `base-devel`
 
 * AUR Helper *(optional)*:
-  * *`yay`*
-  * *`pamac-aur`*
-  * *`trizen`*
+  * `yay`
+  * `pamac-aur`
+  * `trizen`
 
-* Bootloader *(BIOS only)*: *`grub` optional: `os-prober`*
+* Bootloader *(BIOS only)*: `grub` optional: `os-prober`
 
-* Sudo *(grant user)*: *`sudo`*
+* Sudo *(grant user)*: `sudo`
 
-* NTFS support *(optional)*: *`ntfs-3g`*
+* NTFS support *(optional)*: `ntfs-3g`
 
 * Network:
-  * *`networkmanager wget git net-tools`*
-  * *`dhcpcd iw wpa_supplicant wireless_tools`*
+  * `networkmanager wget git net-tools`
+  * `dhcpcd iw wpa_supplicant wireless_tools`
 
 ### Desktop Environment / Window Manager *(optional)*
 
-* Gnome: *`gnome` optional: `gnome-extra`*
+* Gnome: `gnome` optional: `gnome-extra`
 
-* Kde: *`plasma konsole` optional: `kde-applications`*
+* Kde: `plasma konsole` optional: `kde-applications`
 
-* Mate: *`mate mate-terminal` optional: `mate-extra`*
+* Mate: `mate mate-terminal` optional: `mate-extra`
 
-* Xfce: *`xfce4` optional: `xfce4-goodies`*
+* Xfce: `xfce4` optional: `xfce4-goodies`
 
-* Deepin: *`deepin deepin-terminal` optional: `deepin-extra`*
+* Deepin: `deepin deepin-terminal` optional: `deepin-extra`
 
-* Lxqt: *`lxqt` optional: `breeze-icons`*
+* Lxqt: `lxqt` optional: `breeze-icons`
 
-* Cinnamon: *`cinnamon gnome-terminal`*
+* Cinnamon: `cinnamon gnome-terminal`
 
-* Budgie: *`budgie-desktop gnome-terminal`*
+* Budgie: `budgie-desktop gnome-terminal`
 
-* Enlightenment: *`enlightenment terminology`*
+* Enlightenment: `enlightenment terminology`
 
-* Lxde: *`lxde`*
+* Lxde: `lxde`
 
-* Awesome: *`awesome`*
+* Awesome: `awesome`
 
-* Xmonad: *`xmonad xmonad-contrib`*
+* Xmonad: `xmonad xmonad-contrib`
 
-* i3: *`i3`*
+* i3: `i3`
 
 🚨 **Required Packages**
 
 * Xorg *(WM only for xinit)*:
-  * *`xorg-server`*
-  * *`xorg-xinit`*
+  * `xorg-server`
+  * `xorg-xinit`
 
-* NumLock: *`numlockx`*
+* NumLock: `numlockx`
 
-* WM Dependencies *(WM only)*: *`"dmenu xterm"`*
+* WM Dependencies *(WM only)*: `"dmenu xterm"`
 
 ### Display Manager *(optional)*
 
-* Gdm: *`gdm`*
+* Gdm: `gdm`
 
-* Sddm: *`sddm`*
+* Sddm: `sddm`
 
-* Lxdm: *`lxdm`*
+* Lxdm: `lxdm`
 
-* Xdm: *`xorg-xdm xdm-archlinux`*
+* Xdm: `xorg-xdm xdm-archlinux`
 
-* LightDM: *`lightdm`*
+* LightDM: `lightdm`
 
   * Greeter *(optional)*
-  * gtk: *`lightdm-gtk-greeter`*
-  * webkit: *`lightdm-webkit2-greeter`*
-  * pantheon: *`lightdm-pantheon-greeter`*
-  * litarvan: *`lightdm-webkit-theme-litarvan`*
+  * gtk: `lightdm-gtk-greeter`
+  * webkit: `lightdm-webkit2-greeter`
+  * pantheon: `lightdm-pantheon-greeter`
+  * litarvan: `lightdm-webkit-theme-litarvan`
 
 ### GPU Drivers *(optional)*
 
-* Default Driver: *`xf86-video-vesa`*
+* Default Driver: `xf86-video-vesa`
 
 🚨 **Intel**
 
-* Driver: *`xf86-video-intel`*
+* Driver: `xf86-video-intel`
 
-* OpenGL *(optional)*: *`mesa vulkan-intel`*
+* OpenGL *(optional)*: `mesa vulkan-intel`
 
-* Hardware Acceleration *(optional)*: *`libva-intel-driver intel-media-driver`*
+* Hardware Acceleration *(optional)*: `libva-intel-driver intel-media-driver`
 
 🚨 **ATi/AMD**
 
-* Driver: *`xf86-video-ati xf86-video-amdgpu`*
+* Driver: `xf86-video-ati xf86-video-amdgpu`
 
-* OpenGL *(optional)*: *`mesa vulkan-radeon`*
+* OpenGL *(optional)*: `mesa vulkan-radeon`
 
-* Hardware Acceleration *(optional)*: *`mesa-vdpau libva-mesa-driver`*
+* Hardware Acceleration *(optional)*: `mesa-vdpau libva-mesa-driver`
 
 🚨 **Nvidia Open Source**
 
-* Driver: *`xf86-video-nouveau`*
+* Driver: `xf86-video-nouveau`
 
-* OpenGL *(optional)*: *`mesa`*
+* OpenGL *(optional)*: `mesa`
 
-* Hardware Acceleration *(optional)*: *`mesa-vdpau libva-vdpau-driver`*
+* Hardware Acceleration *(optional)*: `mesa-vdpau libva-vdpau-driver`
 
 🚨 **Nvidia Proprietary**
 
 * Driver *(matching kernel)*:
-  * *`nvidia`*
-  * *`nvidia-lts`*
-  * *`nvidia-dkms`*
+  * `nvidia`
+  * `nvidia-lts`
+  * `nvidia-dkms`
 
-* Control panel: *`nvidia-settings`*
+* Control panel: `nvidia-settings`
 
-* OpenGL *(optional)*: *`nvidia-utils`*
+* OpenGL *(optional)*: `nvidia-utils`
 
-* Hardware Acceleration *(optional)*: *`libva-vdpau-driver`*
+* Hardware Acceleration *(optional)*: `libva-vdpau-driver`

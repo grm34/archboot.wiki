@@ -1,6 +1,6 @@
 To set the current zone defined for the system, archboot will create an `/etc/localtime` symlink that points to a zoneinfo file under `/usr/share/zoneinfo/`.
 
-> *archboot supports all [timezones](https://wiki.archlinux.org/index.php/System_time#Time_zone) available in Arch Linux*
+> archboot supports all [timezones](https://wiki.archlinux.org/index.php/System_time#Time_zone) available in Arch Linux
 
 ```bash
 Africa/Abidjan
