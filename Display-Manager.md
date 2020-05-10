@@ -1,4 +1,4 @@
-In case of a desktop environment, you can install the display manager of your choice.
+A [display manager](https://wiki.archlinux.org/index.php/Display_manager), or login manager, is typically a graphical user interface that is displayed at the end of the boot process in place of the default shell. There are various implementations of display managers, just as there are various types of window managers and desktop environments. There is usually a certain amount of customization and themeability available with each one.
 
 * [Gdm](https://wiki.archlinux.org/index.php/GDM)
 * [LightDM](https://wiki.archlinux.org/index.php/LightDM)
@@ -16,6 +16,4 @@ LXDM.......: Xfce4 / Lxde / Lxqt / Enlightenment
 XDM........: Awesome / i3 / Xmonad
 ```
 
-🚨 **Do not forget to select your desktop on the login screen at the first boot** 🚨
-
-More information on display manager is available [here](https://wiki.archlinux.org/index.php/Display_manager)
+* 🚨 **Do not forget to select your desktop on the login screen at the first boot** 🚨

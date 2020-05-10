@@ -1,6 +1,6 @@
-If your plan is to install Arch Linux on more than one disk or if you don't want to format an entire drive, you have to select `no` at `Do you wish to install Arch Linux on a dedicated drive?`
+If your plan is to install Arch Linux on more than one disk or if you don't want to format an entire drive, you have to select `no` at `Do you wish to install Arch Linux on a dedicated DRIVE?`
 
-This option requires you to create and format partitions before running archboot, only partitions drive ID will be prompted.
+This option requires you to [create and format partitions](https://wiki.archlinux.org/index.php/Partitioning) before running archboot, only partitions drive ID will be prompted.
 
 ```bash
 Partitioning scheme:
@@ -11,6 +11,6 @@ Partitioning scheme:
   HOME_PARTITION........: /mnt/home       (optional)
 ```
 
-🚨 **UEFI boot partition requires EFI partition type (ef00) with FAT32 filesystem** 🚨
-
-More information on partitioning is available [here](https://wiki.archlinux.org/index.php/Partitioning)
+* 🚨 **UEFI boot partition requires EFI partition type (ef00) with FAT32 filesystem** 🚨
+* 🚨 **LVM partition requires Volume Group Name (VG): `lvm`** 🚨
+* 🚨 **LUKS encryption requires Physical Group Name (PV): `cryptlvm`** 🚨

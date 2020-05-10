@@ -1,8 +1,10 @@
-If your plan is to use a custom linux kernel, archboot already support:
+## The [Linux kernel](https://wiki.archlinux.org/index.php/Kernel) is an open-source monolithic Unix-like computer operating system kernel
 
-* [Linux Default](https://www.archlinux.org/packages/core/x86_64/linux/)
-* [Linux Hardened](https://www.archlinux.org/packages/extra/x86_64/linux-hardened/)
-* [Linux LTS](https://www.archlinux.org/packages/core/x86_64/linux-lts/)
-* [Linux ZEN](https://www.archlinux.org/packages/extra/x86_64/linux-zen/)
+Arch Linux is based on the Linux kernel. There are various alternative Linux kernels available for Arch Linux in addition to the latest stable kernel.
 
-More information on Linux Kernel is available [here](https://wiki.archlinux.org/index.php/Kernel)
+> archboot already supports
+
+* [Linux default kernel](https://www.archlinux.org/packages/core/x86_64/linux/)
+* [Linux hardened kernel](https://www.archlinux.org/packages/extra/x86_64/linux-hardened/)
+* [Linux LTS kernel](https://www.archlinux.org/packages/core/x86_64/linux-lts/)
+* [Linux ZEN kernel](https://www.archlinux.org/packages/extra/x86_64/linux-zen/)

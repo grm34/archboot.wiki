@@ -1,4 +1,4 @@
-All installed packages are listed here, no more no less.
+## All installed packages are listed here, no more no less.
 
 ### Arch Linux
 
@@ -97,17 +97,17 @@ All installed packages are listed here, no more no less.
 
 * Driver: *`xf86-video-intel`*
 
-* OpenGL *(optional)*: *`mesa`*
+* OpenGL *(optional)*: *`mesa vulkan-intel`*
 
-* Hardware Acceleration *(optional)*: *`vulkan-intel libva-intel-driver libvdpau-va-gl`*
+* Hardware Acceleration *(optional)*: *`libva-intel-driver intel-media-driver`*
 
 🚨 **ATi/AMD** 🚨
 
 * Driver: *`xf86-video-ati xf86-video-amdgpu`*
 
-* OpenGL *(optional)*: *`mesa`*
+* OpenGL *(optional)*: *`mesa vulkan-radeon`*
 
-* Hardware Acceleration *(optional)*: *`vulkan-radeon libva-mesa-driver mesa-vdpau`*
+* Hardware Acceleration *(optional)*: *`mesa-vdpau libva-mesa-driver`*
 
 🚨 **Nvidia Open Source** 🚨
 
@@ -115,7 +115,7 @@ All installed packages are listed here, no more no less.
 
 * OpenGL *(optional)*: *`mesa`*
 
-* Hardware Acceleration *(optional)*: *`libva-vdpau-driver mesa-vdpau`*
+* Hardware Acceleration *(optional)*: *`mesa-vdpau libva-vdpau-driver`*
 
 🚨 **Nvidia Proprietary** 🚨
 
