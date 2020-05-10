@@ -13,11 +13,11 @@
 
 | option | argument | description | example |
 |:--------------:|:---------------:|:----------------------:|:---------------------:|
-| -l, --lang | language | set installer language | sh archboot -l french |
-| -k, --keyboard | keyboard layout | run loadkeys on start | sh archboot -k azerty |
-| -h, --help |  | show help and usage | sh archboot --help |
+| `-l`, `--lang` | `language` | set installer language | `sh archboot -l french` |
+| `-k`, `--keyboard` | `keyboard layout` | run loadkeys on start | `sh archboot -k azerty` |
+| `-h`, `--help` | `null` | show help and usage | `sh archboot --help` |
 
-⚠️ `--lang` sets only installer language *(archboot supports all [languages](https://github.com/grm34/archboot/wiki/Language-code) available in Arch Linux )*.
+🚨 `--lang` sets only installer language *(archboot supports all [languages](https://github.com/grm34/archboot/wiki/Language-code) available in Arch Linux )*.
 
 ### Logs
 
