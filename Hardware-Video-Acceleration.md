@@ -75,6 +75,8 @@ You need to configure the correct driver, see [Configuring VA-API](https://wiki.
 To verify if the VDPAU driver is loaded correctly and retrieve a full report of the configuration run `vdpauinfo`:
 
 ```bash
+$ vdpauinfo
+-----------------------------------------------------------------------
 display: :0   screen: 0
 API version: 1
 Information string: G3DVL VDPAU Driver Shared Library version 1.0
