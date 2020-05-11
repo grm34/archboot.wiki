@@ -22,6 +22,9 @@
   * `yay`
   * `pamac-aur`
   * `trizen`
+  * `pacaur`
+  * `pakku`
+  * `pikaur`
 
 * Bootloader _(BIOS only)_: `grub` optional: `os-prober`
 
