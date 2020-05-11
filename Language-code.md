@@ -1,4 +1,4 @@
-To set the system locale, archboot write the `LANG` variable to `/etc/locale.conf`. The new variable will be written at the bottom of the file.
+To set the system locale, archboot write the `LANG` variable to `/etc/locale.conf`. The corresponding user language variable will be written at the bottom of the file.
 
 > _archboot supports all [languages](https://wiki.archlinux.org/index.php/Locale) available in Arch Linux_
 
