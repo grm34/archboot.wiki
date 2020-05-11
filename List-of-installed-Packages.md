@@ -1,4 +1,4 @@
-### All installed packages are listed here, no more no less
+### All installed packages are listed here, no more no less 🧩
 
 ### Arch Linux
 
@@ -96,7 +96,7 @@
 
 * Default Driver: `xf86-video-vesa`
 
-🚨 **Intel**
+📷 **Intel**
 
 * Driver: `xf86-video-intel`
 
@@ -104,7 +104,7 @@
 
 * Hardware Acceleration _(optional)_: `libva-intel-driver intel-media-driver`
 
-🚨 **ATi/AMD**
+📷 **ATi/AMD**
 
 * Driver: `xf86-video-ati xf86-video-amdgpu`
 
@@ -112,7 +112,7 @@
 
 * Hardware Acceleration _(optional)_: `mesa-vdpau libva-mesa-driver`
 
-🚨 **Nvidia Open Source**
+📷 **Nvidia Open Source**
 
 * Driver: `xf86-video-nouveau`
 
