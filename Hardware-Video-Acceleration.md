@@ -6,16 +6,16 @@ There are several ways to achieve this on Linux:
 * [Video Decode and Presentation API for Unix](https://www.freedesktop.org/wiki/Software/VDPAU/) (VDPAU) is an open source library and API to offload portions of the video decoding process and video post-processing to the GPU video-hardware, developed by NVIDIA.
 * [NVDECODE/NVENCODE](https://developer.nvidia.com/nvidia-video-codec-sdk) - proprietary APIs for hardware video acceleration used by NVIDIA Fermi, Kepler, Maxwell and Pascal generation GPUs.
 
-### Verification
+## Verification
 
 Required packages (according to your GPU) will be installed by archboot.
 Your system may work perfectly out-of-the-box without needing any configuration. Therefore it is a good idea to start with this section to see that it is the case.
 
-#### Verifying VA-API
+### Verifying VA-API
 
 Verify the settings for VA-API by running `vainfo`:
 
-```markdown
+```bash
 $ vainfo
 -----------------------------------------------------------------------
 libva info: VA-API version 0.39.4
@@ -63,7 +63,7 @@ In this example the `i965` driver is used, as you can see in this line:
 
 If the following error is displayed when running `vainfo`:
 
-```markdown
+```bash
 libva info: va_openDriver() returns -1
 vaInitialize failed with error code -1 (unknown libva error),exit
 ```
@@ -74,7 +74,7 @@ You need to configure the correct driver, see [Configuring VA-API](https://wiki.
 
 To verify if the VDPAU driver is loaded correctly and retrieve a full report of the configuration run `vdpauinfo`:
 
-```markdown
+```bash
 display: :0   screen: 0
 API version: 1
 Information string: G3DVL VDPAU Driver Shared Library version 1.0
