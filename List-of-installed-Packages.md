@@ -72,7 +72,7 @@
 
 * NumLock: `numlockx`
 
-* WM Dependencies _(WM only)_: `"dmenu xterm"`
+* WM Dependencies _(WM only)_: `dmenu xterm`
 
 ### Display Manager _(optional)_
 
@@ -120,7 +120,7 @@
 
 * Hardware Acceleration _(optional)_: `mesa-vdpau libva-vdpau-driver`
 
-🚨 **Nvidia Proprietary**
+📷 **Nvidia Proprietary**
 
 * Driver _(matching kernel)_:
   * `nvidia`
