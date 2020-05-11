@@ -110,7 +110,7 @@
 
 * OpenGL _(optional)_: `mesa vulkan-radeon`
 
-* Hardware Acceleration _(optional)_: `mesa-vdpau libva-mesa-driver`
+* Hardware Acceleration _(optional)_: `libva-mesa-driver mesa-vdpau`
 
 📷 **Nvidia Open Source**
 
@@ -118,7 +118,7 @@
 
 * OpenGL _(optional)_: `mesa`
 
-* Hardware Acceleration _(optional)_: `mesa-vdpau libva-vdpau-driver`
+* Hardware Acceleration _(optional)_: `libva-mesa-driver mesa-vdpau`
 
 📷 **Nvidia Proprietary**
 
@@ -132,3 +132,7 @@
 * OpenGL _(optional)_: `nvidia-utils`
 
 * Hardware Acceleration _(optional)_: `libva-vdpau-driver`
+
+#### Hardware Acceleration utils
+
+* Utilities _(optional)_: `libva-utils vdpauinfo`
