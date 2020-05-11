@@ -86,7 +86,7 @@
 
 * LightDM: `lightdm`
 
-  * Greeter _(optional)_
+  * **Greeter _(optional)_**
   * gtk: `lightdm-gtk-greeter`
   * webkit: `lightdm-webkit2-greeter`
   * pantheon: `lightdm-pantheon-greeter`
