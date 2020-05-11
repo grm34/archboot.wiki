@@ -13,7 +13,7 @@ Your system may work perfectly out-of-the-box without needing any configuration.
 
 ### Verifying VA-API
 
-Verify the settings for VA-API by running `vainfo`:
+Verify the settings for VA-API by running _`vainfo`_:
 
 ```bash
 $ vainfo
@@ -61,7 +61,7 @@ In this example the `i965` driver is used, as you can see in this line:
 
 `libva info: Trying to open /usr/lib/dri/**i965**_drv_video.so`
 
-If the following error is displayed when running `vainfo`:
+If the following error is displayed when running _`vainfo`_:
 
 ```bash
 libva info: va_openDriver() returns -1
@@ -72,7 +72,7 @@ You need to configure the correct driver, see [Configuring VA-API](https://wiki.
 
 ### Verifying VDPAU
 
-To verify if the VDPAU driver is loaded correctly and retrieve a full report of the configuration run `vdpauinfo`:
+Verify if the VDPAU driver is loaded correctly and retrieve a full report of the configuration by running _`vdpauinfo`_:
 
 ```bash
 $ vdpauinfo
