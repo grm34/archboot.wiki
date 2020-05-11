@@ -64,7 +64,7 @@
 
 * i3: `i3`
 
-⚠ **Required Packages**
+🚨 **Required Packages**
 
 * Xorg _(WM only for xinit)_:
   * `xorg-server`
