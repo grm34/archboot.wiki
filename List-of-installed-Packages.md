@@ -135,4 +135,4 @@
 
 #### Hardware Acceleration utilities
 
-* Utilities _(optional)_: `libva-utils vdpauinfo`
+* VA-API / VDPAU utilities _(optional)_: `libva-utils vdpauinfo`
