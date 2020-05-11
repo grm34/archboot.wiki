@@ -133,6 +133,6 @@
 
 * Hardware Acceleration _(optional)_: `nvidia-utils`
 
-#### Hardware Acceleration utils
+#### Hardware Acceleration utilities
 
 * Utilities _(optional)_: `libva-utils vdpauinfo`
