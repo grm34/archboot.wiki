@@ -11,7 +11,7 @@ There are several ways to achieve this on Linux:
 _**Required packages (according to your GPU) will be installed by archboot**_.
 Your system may work perfectly out-of-the-box without needing any configuration. Therefore it is a good idea to start with this section to see that it is the case.
 
-#### Verifying VA-API
+### Verifying VA-API
 
 Verify the settings for VA-API by running `vainfo`:
 
@@ -70,7 +70,7 @@ vaInitialize failed with error code -1 (unknown libva error),exit
 
 You need to configure the correct driver, see [Configuring VA-API](https://wiki.archlinux.org/index.php/Hardware_video_acceleration#Configuring_VA-API).
 
-#### Verifying VDPAU
+### Verifying VDPAU
 
 To verify if the VDPAU driver is loaded correctly and retrieve a full report of the configuration run `vdpauinfo`:
 
