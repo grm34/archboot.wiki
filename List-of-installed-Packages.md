@@ -4,36 +4,36 @@
 
 * Base system: `base`
 
-* Firmware *(optional)*: `linux-firmware`
+* Firmware _(optional)_: `linux-firmware`
 
-* Kernel *(optional)*:
+* Kernel _(optional)_:
   * `linux`
   * `linux-hardened`
   * `linux-lts`
   * `linux-zen`
 
-* Microcode *(matching CPU)*:
+* Microcode _(matching CPU)_:
   * `intel-ucode`
   * `amd-ucode`
 
-* Base devel *(AUR only)*: `base-devel`
+* Base devel _(AUR only)_: `base-devel`
 
-* AUR Helper *(optional)*:
+* AUR Helper _(optional)_:
   * `yay`
   * `pamac-aur`
   * `trizen`
 
-* Bootloader *(BIOS only)*: `grub` optional: `os-prober`
+* Bootloader _(BIOS only)_: `grub` optional: `os-prober`
 
-* Sudo *(grant user)*: `sudo`
+* Sudo _(grant user)_: `sudo`
 
-* NTFS support *(optional)*: `ntfs-3g`
+* NTFS support _(optional)_: `ntfs-3g`
 
 * Network:
   * `networkmanager wget git net-tools`
   * `dhcpcd iw wpa_supplicant wireless_tools`
 
-### Desktop Environment / Window Manager *(optional)*
+### Desktop Environment / Window Manager _(optional)_
 
 * Gnome: `gnome` optional: `gnome-extra`
 
@@ -63,15 +63,15 @@
 
 🚨 **Required Packages**
 
-* Xorg *(WM only for xinit)*:
+* Xorg _(WM only for xinit)_:
   * `xorg-server`
   * `xorg-xinit`
 
 * NumLock: `numlockx`
 
-* WM Dependencies *(WM only)*: `"dmenu xterm"`
+* WM Dependencies _(WM only)_: `"dmenu xterm"`
 
-### Display Manager *(optional)*
+### Display Manager _(optional)_
 
 * Gdm: `gdm`
 
@@ -83,13 +83,13 @@
 
 * LightDM: `lightdm`
 
-  * Greeter *(optional)*
+  * Greeter _(optional)_
   * gtk: `lightdm-gtk-greeter`
   * webkit: `lightdm-webkit2-greeter`
   * pantheon: `lightdm-pantheon-greeter`
   * litarvan: `lightdm-webkit-theme-litarvan`
 
-### GPU Drivers *(optional)*
+### GPU Drivers _(optional)_
 
 * Default Driver: `xf86-video-vesa`
 
@@ -97,35 +97,35 @@
 
 * Driver: `xf86-video-intel`
 
-* OpenGL *(optional)*: `mesa vulkan-intel`
+* OpenGL _(optional)_: `mesa vulkan-intel`
 
-* Hardware Acceleration *(optional)*: `libva-intel-driver intel-media-driver`
+* Hardware Acceleration _(optional)_: `libva-intel-driver intel-media-driver`
 
 🚨 **ATi/AMD**
 
 * Driver: `xf86-video-ati xf86-video-amdgpu`
 
-* OpenGL *(optional)*: `mesa vulkan-radeon`
+* OpenGL _(optional)_: `mesa vulkan-radeon`
 
-* Hardware Acceleration *(optional)*: `mesa-vdpau libva-mesa-driver`
+* Hardware Acceleration _(optional)_: `mesa-vdpau libva-mesa-driver`
 
 🚨 **Nvidia Open Source**
 
 * Driver: `xf86-video-nouveau`
 
-* OpenGL *(optional)*: `mesa`
+* OpenGL _(optional)_: `mesa`
 
-* Hardware Acceleration *(optional)*: `mesa-vdpau libva-vdpau-driver`
+* Hardware Acceleration _(optional)_: `mesa-vdpau libva-vdpau-driver`
 
 🚨 **Nvidia Proprietary**
 
-* Driver *(matching kernel)*:
+* Driver _(matching kernel)_:
   * `nvidia`
   * `nvidia-lts`
   * `nvidia-dkms`
 
 * Control panel: `nvidia-settings`
 
-* OpenGL *(optional)*: `nvidia-utils`
+* OpenGL _(optional)_: `nvidia-utils`
 
-* Hardware Acceleration *(optional)*: `libva-vdpau-driver`
+* Hardware Acceleration _(optional)_: `libva-vdpau-driver`

@@ -6,14 +6,12 @@ A [display manager](https://wiki.archlinux.org/index.php/Display_manager), or lo
 * [Lxdm](https://wiki.archlinux.org/index.php/LXDM)
 * [Xdm](https://wiki.archlinux.org/index.php/XDM)
 
-```bash
-Default Display Manager:
+    Default Display Manager:
 
-GDM........: Gnome
-SDDM.......: KDE
-LIGHTDM....: Deepin / Budgie / Cinnamon / Mate
-LXDM.......: Xfce4 / Lxde / Lxqt / Enlightenment
-XDM........: Awesome / i3 / Xmonad
-```
+    GDM........: Gnome
+    SDDM.......: KDE
+    LIGHTDM....: Deepin / Budgie / Cinnamon / Mate
+    LXDM.......: Xfce4 / Lxde / Lxqt / Enlightenment
+    XDM........: Awesome / i3 / Xmonad
 
-🚨 *Do not forget to select your desktop on the login screen at the first boot !*
+🚨 _Do not forget to select your desktop on the login screen at the first boot !_
