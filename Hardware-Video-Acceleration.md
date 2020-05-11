@@ -102,4 +102,4 @@ VC1_MAIN                        2  9216  2048  1152
 VC1_ADVANCED                    4  9216  2048  1152
 ```
 
-If error occurs you need to configure the correct driver, see [Configuring VDPAU](https://wiki.archlinux.org/index.php/Hardware_video_acceleration#Configuring_VDPAU).
+If error is displayed when running `vdpauinfo`, you need to configure the correct driver, see [Configuring VDPAU](https://wiki.archlinux.org/index.php/Hardware_video_acceleration#Configuring_VDPAU).
