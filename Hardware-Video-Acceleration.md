@@ -8,10 +8,10 @@ There are several ways to achieve this on Linux:
 
 ## Verification
 
-Required packages (according to your GPU) will be installed by archboot.
+_**Required packages (according to your GPU) will be installed by archboot**_.
 Your system may work perfectly out-of-the-box without needing any configuration. Therefore it is a good idea to start with this section to see that it is the case.
 
-### Verifying VA-API
+#### Verifying VA-API
 
 Verify the settings for VA-API by running `vainfo`:
 
