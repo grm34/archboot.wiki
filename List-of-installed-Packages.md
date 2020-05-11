@@ -131,7 +131,7 @@
 
 * OpenGL _(optional)_: `nvidia-utils`
 
-* Hardware Acceleration _(optional)_: `libva-vdpau-driver`
+* Hardware Acceleration _(optional)_: `nvidia-utils`
 
 #### Hardware Acceleration utils
 
